@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T07:42:55.160Z",
+  "generatedAt": "2026-11-28T16:51:12.637Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-11-28T07:42:55.159Z",
+      "fetchedAt": "2026-11-28T16:51:12.637Z",
       "items": [
         {
           "id": "519cd9cd0c01c744359f0ac465c8e4c7685dec55",
@@ -111,8 +111,38 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-11-28T07:42:55.051Z",
+      "fetchedAt": "2026-11-28T16:51:12.184Z",
       "items": [
+        {
+          "id": "d00b9673a22b59016d59516e2d7026adfe4d4a0d",
+          "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+          "link": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-11-28T15:09:52.000Z",
+          "author": "刘学文",
+          "contentSnippet": "猛将也懂兵法，可当帅才。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "猛将也懂兵法，可当帅才。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "54b8d25ffa77b5bd5884c1361127cd9bc4a78ce4",
+          "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
+          "link": "https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-11-28T14:49:04.000Z",
+          "author": "刘学文",
+          "contentSnippet": "纯电很猛，但纯电不是全部，更不是长城的全部。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "纯电很猛，但纯电不是全部，更不是长城的全部。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "feb210c15b7dc99f8ea8dd6439b0e62762e26156",
+          "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+          "link": "https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-11-28T14:13:03.000Z",
+          "author": "刘学文",
+          "contentSnippet": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "3e067603b9f0a4a1be8802633534c27674745ad4",
           "title": "德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展",
@@ -282,43 +312,13 @@
           "contentSnippet": "大车就是要七座。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "大车就是要七座。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "156b61f1da15afa9a21c42f17643a27e28caddcc",
-          "title": "华为全新一代巨鲸电池平台：电池安全，不能只看新车出厂的那一天",
-          "link": "https://www.ifanr.com/1695738?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T07:06:54.000Z",
-          "author": "刘学文",
-          "contentSnippet": "安全是个警钟长鸣的事情。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "安全是个警钟长鸣的事情。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "ca217b3417a8d653302b0b11ad77175457a49222",
-          "title": "Claude Code 灵魂人物，开始反思 Vibe Coding 的未来了",
-          "link": "https://www.ifanr.com/1695671?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T03:49:58.000Z",
-          "author": "山宗",
-          "contentSnippet": "AI 既是一场工业革命，也是一场文艺复兴。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "AI 既是一场工业革命，也是一场文艺复兴。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "ce3409fab614425681e211321f3faa4a7cb98238",
-          "title": "华为 Mate X8 评测：终局之战",
-          "link": "https://www.ifanr.com/1695642?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T03:06:45.000Z",
-          "author": "马扶摇",
-          "contentSnippet": "七年之期已到……\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "七年之期已到……<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-11-28T07:42:53.897Z",
+      "fetchedAt": "2026-11-28T16:51:11.752Z",
       "items": [
         {
           "id": "10b93bba0282b2ab11f5bab9b30db4b3df11ce5c",
