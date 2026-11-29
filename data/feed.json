@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-11-29T03:43:31.552Z",
+  "generatedAt": "2026-11-29T13:19:35.558Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-11-29T03:43:31.513Z",
+      "fetchedAt": "2026-11-29T13:19:35.500Z",
       "items": [
+        {
+          "id": "92ecd4c53b19b9fbc811b7c679838108c0f421ec",
+          "title": "ArcZip：更关心「下一步」的解压工具",
+          "link": "https://sspai.com/post/119133",
+          "pubDate": "2026-11-29T07:54:33.000Z",
+          "author": "Mac张",
+          "contentSnippet": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119133\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "519cd9cd0c01c744359f0ac465c8e4c7685dec55",
           "title": "「黑五」值得买：不容错过的数码硬件优惠",
@@ -95,23 +105,13 @@
           "contentSnippet": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。查看全文",
           "content": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。<a href=\"https://sspai.com/post/119560\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "5aaaa86e33a33f7a586540a2aacc8dd1ef9e9e1e",
-          "title": "翻开 2027， 值得入手的新年日历推荐",
-          "link": "https://sspai.com/post/119264",
-          "pubDate": "2026-11-25T09:48:34.000Z",
-          "author": "ElijahLee",
-          "contentSnippet": "按照中国的农历纪年法，2027年是羊年，《说文解字》说「羊，祥也」。《诗经・小雅・无羊》云「尔羊来思，其角濈濈」，写羊群缓缓归野，安然相聚，恰合丁未岁的平和气象。一只吉羊，一册日历，便是收纳这一年日常 ...查看全文",
-          "content": "按照中国的农历纪年法，2027年是羊年，《说文解字》说「羊，祥也」。《诗经・小雅・无羊》云「尔羊来思，其角濈濈」，写羊群缓缓归野，安然相聚，恰合丁未岁的平和气象。一只吉羊，一册日历，便是收纳这一年日常 ...<a href=\"https://sspai.com/post/119264\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-11-29T03:43:31.552Z",
+      "fetchedAt": "2026-11-29T13:19:35.558Z",
       "items": [
         {
           "id": "d00b9673a22b59016d59516e2d7026adfe4d4a0d",
@@ -318,7 +318,7 @@
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-11-29T03:43:30.570Z",
+      "fetchedAt": "2026-11-29T13:19:34.450Z",
       "items": [
         {
           "id": "10b93bba0282b2ab11f5bab9b30db4b3df11ce5c",
