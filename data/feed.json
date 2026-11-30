@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-11-29T21:44:25.722Z",
+  "generatedAt": "2026-11-30T03:25:26.531Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-11-29T21:44:25.565Z",
+      "fetchedAt": "2026-11-30T03:25:26.229Z",
       "items": [
+        {
+          "id": "76a562c9bf489fe91aa3c8c4eeffa325a00272c7",
+          "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+          "link": "https://sspai.com/post/119766",
+          "pubDate": "2026-11-29T23:29:35.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "Anthropic 否认 Claude 故意破坏行为\nOpenAI 反诉苹果窃密\nSpaceX 与特斯拉接近达成合并\n华为以特朗普命名总部走廊\nStarlink 限速制约乌军无人机作战\n多家电动自行车企业被约谈要求妥善处理退车\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
+          "content": "<p>Anthropic 否认 Claude 故意破坏行为</p><p>OpenAI 反诉苹果窃密</p><p>SpaceX 与特斯拉接近达成合并</p><p>华为以特朗普命名总部走廊</p><p>Starlink 限速制约乌军无人机作战</p><p>多家电动自行车企业被约谈要求妥善处理退车</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/119766\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "92ecd4c53b19b9fbc811b7c679838108c0f421ec",
           "title": "ArcZip：更关心「下一步」的解压工具",
@@ -95,24 +105,24 @@
           "contentSnippet": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。查看全文",
           "content": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。<a href=\"https://sspai.com/post/117510\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "46b6b85a46fbdd425c5b7884b6741713f1757538",
-          "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-          "link": "https://sspai.com/post/119560",
-          "pubDate": "2026-11-26T00:08:07.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。查看全文",
-          "content": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。<a href=\"https://sspai.com/post/119560\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-11-29T21:44:25.722Z",
+      "fetchedAt": "2026-11-30T03:25:26.531Z",
       "items": [
+        {
+          "id": "fd7d168eaba2b8e5d5652d07ee895e4986eef2a0",
+          "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+          "link": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-11-30T00:32:59.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修\r\n· 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择\r\n· 神舟二十三号成功着陆，中国空间站首名外籍航天员返回\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修\r\n· 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择\r\n· 神舟二十三号成功着陆，中国空间站首名外籍航天员返回<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "d00b9673a22b59016d59516e2d7026adfe4d4a0d",
           "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
@@ -151,6 +161,16 @@
           "author": "李华",
           "contentSnippet": "奥迪也拥有了他们的「大 9 系」。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "奥迪也拥有了他们的「大 9 系」。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "83bcafcc583f1e9c02396da7a82a3d82245041a0",
+          "title": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+          "link": "https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-11-28T00:50:17.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 千问辟遥后训练负责人离职，称将起诉发布者\r\n· 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 \r\n· 海康威视回应「取消大小周遭抵制」报道：不属实\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 千问辟遥后训练负责人离职，称将起诉发布者\r\n· 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 \r\n· 海康威视回应「取消大小周遭抵制」报道：不属实<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         },
         {
@@ -292,33 +312,13 @@
           "contentSnippet": "零跑 Lafa5 不是零跑卖得最好的车，但一定是零跑最有趣的车。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "零跑 Lafa5 不是零跑卖得最好的车，但一定是零跑最有趣的车。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "9162531c03dda7053f40a2a7f31f723cd9f3e3ec",
-          "title": "30.98 万元起！换装 800V 和三联屏的问界新 M7 亮相｜广州车展",
-          "link": "https://www.ifanr.com/1695775?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T08:01:41.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "问界的拳头产品迎来换代。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "问界的拳头产品迎来换代。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "818797913720bfe9f4a17584f66ffb017e279f12",
-          "title": "30.98 万元起，领克 900L 想让大七座 SUV 重新成为主流丨广州车展",
-          "link": "https://www.ifanr.com/1695759?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T07:29:45.000Z",
-          "author": "刘学文",
-          "contentSnippet": "大车就是要七座。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "大车就是要七座。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-11-29T21:44:24.456Z",
+      "fetchedAt": "2026-11-30T03:25:25.196Z",
       "items": [
         {
           "id": "10b93bba0282b2ab11f5bab9b30db4b3df11ce5c",
