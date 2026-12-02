@@ -1,11 +1,41 @@
 {
-  "generatedAt": "2026-12-01T06:50:51.161Z",
+  "generatedAt": "2026-12-02T04:24:48.428Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-01T06:50:50.635Z",
+      "fetchedAt": "2026-12-02T04:24:47.990Z",
       "items": [
+        {
+          "id": "e182105619b8ef74e27ed7e673a356129372cb28",
+          "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+          "link": "https://sspai.com/post/119902",
+          "pubDate": "2026-12-02T00:56:16.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。查看全文",
+          "content": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。<a href=\"https://sspai.com/post/119902\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "b8fe38c92e4e7c5a1d3c36fc12358bb8cd14fb20",
+          "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+          "link": "https://sspai.com/post/119862",
+          "pubDate": "2026-12-01T09:08:45.000Z",
+          "author": "Matrix机器人",
+          "contentSnippet": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+          "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/119862\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "862c155ef9773e93a5aeb887e8d838a69b4217f3",
+          "title": "往返日本数次，这是我的东京购物地图",
+          "link": "https://sspai.com/post/119848",
+          "pubDate": "2026-12-01T07:00:00.000Z",
+          "author": "程天冲",
+          "contentSnippet": "Hello Tokyo，下次我再带着空行李与你相见。查看全文",
+          "content": "Hello Tokyo，下次我再带着空行李与你相见。<a href=\"https://sspai.com/post/119848\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "5e87c68cc0697ad2426f68fbd7c72a37ef25f887",
           "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
@@ -67,16 +97,6 @@
           "image": ""
         },
         {
-          "id": "76a562c9bf489fe91aa3c8c4eeffa325a00272c7",
-          "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-          "link": "https://sspai.com/post/119766",
-          "pubDate": "2026-11-29T23:29:35.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "Anthropic 否认 Claude 故意破坏行为\nOpenAI 反诉苹果窃密\nSpaceX 与特斯拉接近达成合并\n华为以特朗普命名总部走廊\nStarlink 限速制约乌军无人机作战\n多家电动自行车企业被约谈要求妥善处理退车\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
-          "content": "<p>Anthropic 否认 Claude 故意破坏行为</p><p>OpenAI 反诉苹果窃密</p><p>SpaceX 与特斯拉接近达成合并</p><p>华为以特朗普命名总部走廊</p><p>Starlink 限速制约乌军无人机作战</p><p>多家电动自行车企业被约谈要求妥善处理退车</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/119766\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
           "id": "92ecd4c53b19b9fbc811b7c679838108c0f421ec",
           "title": "ArcZip：更关心「下一步」的解压工具",
           "link": "https://sspai.com/post/119133",
@@ -85,34 +105,74 @@
           "contentSnippet": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
           "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119133\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "519cd9cd0c01c744359f0ac465c8e4c7685dec55",
-          "title": "「黑五」值得买：不容错过的数码硬件优惠",
-          "link": "https://sspai.com/post/119651",
-          "pubDate": "2026-11-28T03:30:00.000Z",
-          "author": "化学心情下2",
-          "contentSnippet": "除了软件服务，这个黑五还有这些硬件值得一看。查看全文",
-          "content": "除了软件服务，这个黑五还有这些硬件值得一看。<a href=\"https://sspai.com/post/119651\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "1b9781d2e32f75c01046a09ce432351f8fe846cb",
-          "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
-          "link": "https://sspai.com/post/119686",
-          "pubDate": "2026-11-28T00:47:47.000Z",
-          "author": "板斧",
-          "contentSnippet": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ...查看全文",
-          "content": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ...<a href=\"https://sspai.com/post/119686\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-01T06:50:51.161Z",
+      "fetchedAt": "2026-12-02T04:24:48.427Z",
       "items": [
+        {
+          "id": "571a4e0dc95b299bcc52760c75004a91b643a5a0",
+          "title": "骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了",
+          "link": "https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-02T04:12:28.000Z",
+          "author": "罗嘉阳",
+          "contentSnippet": "创作者越自由，被记录的生命也就越有可能保持它原本的自由。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "创作者越自由，被记录的生命也就越有可能保持它原本的自由。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "449198f2624f7a7a7142ec64c3db96bf32b5195d",
+          "title": "保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
+          "link": "https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-02T02:21:39.000Z",
+          "author": "陈世琛",
+          "contentSnippet": "究竟会是美好重现还是东施效颦？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "究竟会是美好重现还是东施效颦？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "8a514a4888c2ac8f70ed04d8f2c81f0abe1e26c4",
+          "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+          "link": "https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-02T01:50:37.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "再见，股神\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "再见，股神<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "a7ae479f2382938c1728f369d7aca906d1942e2a",
+          "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+          "link": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-01T23:51:55.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨\r\n· 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高\r\n· 小米 18 Fold 涨价 1000 元，起售价调至 11999 元\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨\r\n· 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高\r\n· 小米 18 Fold 涨价 1000 元，起售价调至 11999 元<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "aeb705d57bbd9f82110a6adfd73278d9b2d6cfe3",
+          "title": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
+          "link": "https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-01T10:54:11.000Z",
+          "author": "李超凡",
+          "contentSnippet": "把「摄影机」装进口袋之后\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "把「摄影机」装进口袋之后<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "91e47e817293d437b0011b4e52e1f6e929855f27",
+          "title": "后 AI 时代，创造力即生产力",
+          "link": "https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-01T09:08:54.000Z",
+          "author": "马扶摇",
+          "contentSnippet": "当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "当制造不再是少数人掌握的手艺，制造就能成为每个人的生产力<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "b24d0894dfc95120bd481340dfe0734eeef824af",
           "title": "逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」",
@@ -252,73 +312,13 @@
           "contentSnippet": "奥迪也拥有了他们的「大 9 系」。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "奥迪也拥有了他们的「大 9 系」。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "83bcafcc583f1e9c02396da7a82a3d82245041a0",
-          "title": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
-          "link": "https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-28T00:50:17.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 千问辟遥后训练负责人离职，称将起诉发布者\r\n· 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 \r\n· 海康威视回应「取消大小周遭抵制」报道：不属实\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 千问辟遥后训练负责人离职，称将起诉发布者\r\n· 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 \r\n· 海康威视回应「取消大小周遭抵制」报道：不属实<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "420cd2d1e800cc6fd40e9404cac93c9f801604e4",
-          "title": "24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展",
-          "link": "https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T16:41:37.000Z",
-          "author": "李华",
-          "contentSnippet": "新世代的宝马，依旧是「驾驶者之车」。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "新世代的宝马，依旧是「驾驶者之车」。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "e1f5e2817553d0b32336ac865f9cda63d9397403",
-          "title": "9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展",
-          "link": "https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T15:29:34.000Z",
-          "author": "刘学文",
-          "contentSnippet": "生活方式，可大可小。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "生活方式，可大可小。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "d96d2a4487dec17cae09cdf4ac121f72aafaeb29",
-          "title": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
-          "link": "https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T12:20:17.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "十年前为中国造大空间，十年后用中国场景定义全球车。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "十年前为中国造大空间，十年后用中国场景定义全球车。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "99a6d0a8d55fe41eb731145978b084468eaa4846",
-          "title": "启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
-          "link": "https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T12:16:32.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "15 万级家用车车主，也在认真用高阶智驾了。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "15 万级家用车车主，也在认真用高阶智驾了。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "1411198ad9aa8a9ae715431104f64ca3cac38474",
-          "title": "捷途纵横 R700 发布：华为乾崑智驾配大梁，家用硬派两手抓｜广州车展",
-          "link": "https://www.ifanr.com/1695926?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-11-27T12:13:40.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "穿西装的方盒子。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "穿西装的方盒子。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-01T06:50:49.640Z",
+      "fetchedAt": "2026-12-02T04:24:46.930Z",
       "items": [
         {
           "id": "10b93bba0282b2ab11f5bab9b30db4b3df11ce5c",
