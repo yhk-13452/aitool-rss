@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-04T05:54:59.897Z",
+  "generatedAt": "2026-12-04T14:45:39.143Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-04T05:54:59.770Z",
+      "fetchedAt": "2026-12-04T14:45:39.104Z",
       "items": [
+        {
+          "id": "6c94c8078c940d6562dca96697ccf46e0dfa8f4b",
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "link": "https://sspai.com/post/120038",
+          "pubDate": "2026-12-04T10:39:05.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文",
+          "content": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...<a href=\"https://sspai.com/post/120038\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "a48e947060601756fc4c7fac8154871670fa3629",
+          "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+          "link": "https://sspai.com/post/119145",
+          "pubDate": "2026-12-04T06:48:59.000Z",
+          "author": "随便好啦",
+          "contentSnippet": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文",
+          "content": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？<a href=\"https://sspai.com/post/119145\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "8414524e90ad60a9cfdcbb1a7b29ccab684a1e81",
           "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
@@ -85,34 +105,34 @@
           "contentSnippet": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文",
           "content": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。<a href=\"https://sspai.com/post/84574\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "b92a38c649495cd557c1d5dc088415a5b09f821a",
-          "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-          "link": "https://sspai.com/post/119867",
-          "pubDate": "2026-12-02T03:37:05.000Z",
-          "author": "ElijahLee",
-          "contentSnippet": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...查看全文",
-          "content": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...<a href=\"https://sspai.com/post/119867\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "e182105619b8ef74e27ed7e673a356129372cb28",
-          "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
-          "link": "https://sspai.com/post/119902",
-          "pubDate": "2026-12-02T00:56:16.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。查看全文",
-          "content": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。<a href=\"https://sspai.com/post/119902\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-04T05:54:59.896Z",
+      "fetchedAt": "2026-12-04T14:45:39.143Z",
       "items": [
+        {
+          "id": "6fef1bbbdce2728453e7bb94b863c8b20d1f1351",
+          "title": "AI 已经能「开盒」所有人",
+          "link": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-04T08:48:03.000Z",
+          "author": "张子豪",
+          "contentSnippet": "AI 已经不知不觉中，改变了人类社会里太多的规则\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "AI 已经不知不觉中，改变了人类社会里太多的规则<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "ac8f1ee1b81bbe7a6b428932c1e1f64527b589a6",
+          "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
+          "link": "https://www.ifanr.com/1698489?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-04T07:05:30.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "好日子真的会过去\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "好日子真的会过去<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "05a8e7509a4f6a70f58b7905a3c119db63aed1fc",
           "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
@@ -292,33 +312,13 @@
           "contentSnippet": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨\r\n· 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高\r\n· 小米 18 Fold 涨价 1000 元，起售价调至 11999 元\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨\r\n· 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高\r\n· 小米 18 Fold 涨价 1000 元，起售价调至 11999 元<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "72be4aeab14ca65ec8854d224fa5b8cea52b8bb7",
-          "title": "影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机",
-          "link": "https://www.ifanr.com/1696169?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-01T12:00:14.000Z",
-          "author": "方俊鸣",
-          "contentSnippet": "运动是生活的一部分，而生活远比运动辽阔。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "运动是生活的一部分，而生活远比运动辽阔。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "aeb705d57bbd9f82110a6adfd73278d9b2d6cfe3",
-          "title": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
-          "link": "https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-01T10:54:11.000Z",
-          "author": "李超凡",
-          "contentSnippet": "把「摄影机」装进口袋之后\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "把「摄影机」装进口袋之后<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-04T05:54:58.976Z",
+      "fetchedAt": "2026-12-04T14:45:38.123Z",
       "items": [
         {
           "id": "9983a12706005b653564bbe373ebb0321dc06f54",
