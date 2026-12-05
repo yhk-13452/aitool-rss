@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T22:29:29.762Z",
+  "generatedAt": "2026-12-05T04:19:11.676Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-04T22:29:28.784Z",
+      "fetchedAt": "2026-12-05T04:19:11.567Z",
       "items": [
         {
           "id": "6c94c8078c940d6562dca96697ccf46e0dfa8f4b",
@@ -111,8 +111,38 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-04T22:29:29.761Z",
+      "fetchedAt": "2026-12-05T04:19:11.675Z",
       "items": [
+        {
+          "id": "d6e6f1b6d3b7b983e94bd228798c29a87f092a7e",
+          "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+          "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-05T04:00:48.000Z",
+          "author": "樊 尔",
+          "contentSnippet": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "5444ebb25d090accf0758fcfe932a3cefbd7306e",
+          "title": "用了 AI 之后，我变得不幸福了",
+          "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-05T02:03:35.000Z",
+          "author": "张子豪",
+          "contentSnippet": "年轻人的 AI 困境\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "年轻人的 AI 困境<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "c5931df990c184d617748a0aa887377890255d57",
+          "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+          "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-05T00:28:37.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数\r\n· 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录\r\n· 一汽-大众确认大众 CC 停产\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数\r\n· 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录\r\n· 一汽-大众确认大众 CC 停产<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "6fef1bbbdce2728453e7bb94b863c8b20d1f1351",
           "title": "AI 已经能「开盒」所有人",
@@ -282,43 +312,13 @@
           "contentSnippet": "创作者越自由，被记录的生命也就越有可能保持它原本的自由。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "创作者越自由，被记录的生命也就越有可能保持它原本的自由。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "449198f2624f7a7a7142ec64c3db96bf32b5195d",
-          "title": "保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？",
-          "link": "https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-02T02:21:39.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "究竟会是美好重现还是东施效颦？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "究竟会是美好重现还是东施效颦？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "8a514a4888c2ac8f70ed04d8f2c81f0abe1e26c4",
-          "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
-          "link": "https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-02T01:50:37.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "再见，股神\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "再见，股神<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "a7ae479f2382938c1728f369d7aca906d1942e2a",
-          "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
-          "link": "https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-01T23:51:55.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨\r\n· 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高\r\n· 小米 18 Fold 涨价 1000 元，起售价调至 11999 元\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 力箭一号完成首次海上发射，三颗导航增强卫星入轨\r\n· 11 月车企成绩单：上汽销量近 44 万辆，零跑、小鹏交付创新高\r\n· 小米 18 Fold 涨价 1000 元，起售价调至 11999 元<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-04T22:29:28.073Z",
+      "fetchedAt": "2026-12-05T04:19:10.400Z",
       "items": [
         {
           "id": "9983a12706005b653564bbe373ebb0321dc06f54",
