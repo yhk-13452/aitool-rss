@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-05T04:19:11.676Z",
+  "generatedAt": "2026-12-05T14:18:31.190Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-05T04:19:11.567Z",
+      "fetchedAt": "2026-12-05T14:18:31.190Z",
       "items": [
+        {
+          "id": "2539f617bd6512f67a79054990320f933439b075",
+          "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+          "link": "https://sspai.com/prime/story/inside-release-notes-261205",
+          "pubDate": "2026-12-05T09:01:11.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "[......]\n查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+          "content": "<p>[......]</p><a href=\"https://sspai.com/prime/story/inside-release-notes-261205\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a >，订阅后可阅读全文。</p >",
+          "image": ""
+        },
+        {
+          "id": "2590cabb6c1d8f0cccdcbc8be07b6e7340807632",
+          "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+          "link": "https://sspai.com/post/120053",
+          "pubDate": "2026-12-05T07:57:37.000Z",
+          "author": "大大大K",
+          "contentSnippet": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。查看全文",
+          "content": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。<a href=\"https://sspai.com/post/120053\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "6c94c8078c940d6562dca96697ccf46e0dfa8f4b",
           "title": "本周看什么 | 最近值得一看的 9 部作品",
@@ -85,33 +105,13 @@
           "contentSnippet": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
           "content": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。<a href=\"https://sspai.com/post/119930\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "768ea9759e44a33742a43e48cc710a31c02e9d7e",
-          "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-          "link": "https://sspai.com/post/119918",
-          "pubDate": "2026-12-02T09:31:00.000Z",
-          "author": "克莱德",
-          "contentSnippet": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文",
-          "content": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……<a href=\"https://sspai.com/post/119918\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "83abb7c0d8e25fedbe2dedb10ad8fae0308093f3",
-          "title": "入门到精通：从今天开始成为感冒专家",
-          "link": "https://sspai.com/post/84574",
-          "pubDate": "2026-12-02T06:55:00.000Z",
-          "author": "叁思Santh",
-          "contentSnippet": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文",
-          "content": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。<a href=\"https://sspai.com/post/84574\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-05T04:19:11.675Z",
+      "fetchedAt": "2026-12-05T14:18:30.589Z",
       "items": [
         {
           "id": "d6e6f1b6d3b7b983e94bd228798c29a87f092a7e",
@@ -318,7 +318,7 @@
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-05T04:19:10.400Z",
+      "fetchedAt": "2026-12-05T14:18:29.397Z",
       "items": [
         {
           "id": "9983a12706005b653564bbe373ebb0321dc06f54",
