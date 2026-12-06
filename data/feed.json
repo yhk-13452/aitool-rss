@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-06T03:55:02.736Z",
+  "generatedAt": "2026-12-06T13:24:47.250Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-06T03:55:02.736Z",
+      "fetchedAt": "2026-12-06T13:24:47.249Z",
       "items": [
+        {
+          "id": "d81407d48b2cc1855bd84d22cc5f4ab3a461d563",
+          "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+          "link": "https://sspai.com/post/119330",
+          "pubDate": "2026-12-06T07:16:26.000Z",
+          "author": "Morax",
+          "contentSnippet": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119330\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "2539f617bd6512f67a79054990320f933439b075",
           "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
@@ -95,24 +105,24 @@
           "contentSnippet": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文",
           "content": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。<a href=\"https://sspai.com/post/119957\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "f4b90ed7f01f594c31458a77a1f2324141283b95",
-          "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-          "link": "https://sspai.com/post/119930",
-          "pubDate": "2026-12-02T23:35:33.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
-          "content": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。<a href=\"https://sspai.com/post/119930\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-06T03:55:02.697Z",
+      "fetchedAt": "2026-12-06T13:24:46.766Z",
       "items": [
+        {
+          "id": "14b05fe19891d285e38fd53428278dec64312510",
+          "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+          "link": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-06T07:00:05.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "音乐会自己说话\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "音乐会自己说话<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "ed26df5ae7b1dcf8d132578ec05f54a6d175daa2",
           "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
@@ -302,23 +312,13 @@
           "contentSnippet": "对我们来说，改掉简单密码才是正经事\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "对我们来说，改掉简单密码才是正经事<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "311f22762f1a98dba6096c9ba788aebeb20e2e7a",
-          "title": "这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志",
-          "link": "https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-02T09:44:03.000Z",
-          "author": "彭海星",
-          "contentSnippet": "是智能怀表，还是电子宠物？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "是智能怀表，还是电子宠物？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-06T03:55:01.814Z",
+      "fetchedAt": "2026-12-06T13:24:45.891Z",
       "items": [
         {
           "id": "9983a12706005b653564bbe373ebb0321dc06f54",
