@@ -1,11 +1,41 @@
 {
-  "generatedAt": "2026-12-07T03:26:29.541Z",
+  "generatedAt": "2026-12-07T15:11:52.744Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-07T03:26:29.330Z",
+      "fetchedAt": "2026-12-07T15:11:52.676Z",
       "items": [
+        {
+          "id": "727a34f2cac99f33fc97d8d09262e18527177af1",
+          "title": "派评 | 近期值得关注的 App",
+          "link": "https://sspai.com/post/120157",
+          "pubDate": "2026-12-07T10:13:44.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+          "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/120157\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "68da3bcc441dd2513e69734e7c8deda00849df8b",
+          "title": "工作多年后，还有必要再读一个硕士吗？",
+          "link": "https://sspai.com/post/120120",
+          "pubDate": "2026-12-07T07:00:15.000Z",
+          "author": "gh445",
+          "contentSnippet": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。查看全文",
+          "content": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。<a href=\"https://sspai.com/post/120120\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "a6231ca0de00846c825ec6df4d4af01592539f7a",
+          "title": "LaunchOS：原生的启动台，给念旧的你",
+          "link": "https://sspai.com/post/103701",
+          "pubDate": "2026-12-07T02:32:45.000Z",
+          "author": "章萧醇",
+          "contentSnippet": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。查看全文",
+          "content": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。<a href=\"https://sspai.com/post/103701\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "5ab3f270b916ff626e36c1f27393dfbca13da65d",
           "title": "派早报：特斯拉 FSD 在中国落地",
@@ -75,44 +105,44 @@
           "contentSnippet": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文",
           "content": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...<a href=\"https://sspai.com/post/119956\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "7c880047922076e5385ec956f939bbf09d3818ce",
-          "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
-          "link": "https://sspai.com/post/119998",
-          "pubDate": "2026-12-04T00:30:36.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文",
-          "content": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。<a href=\"https://sspai.com/post/119998\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "d7d18fb5e60b4c6f09f9109f97d568ee52af8c6b",
-          "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
-          "link": "https://sspai.com/post/119984",
-          "pubDate": "2026-12-03T14:05:35.000Z",
-          "author": "waychane",
-          "contentSnippet": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文",
-          "content": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...<a href=\"https://sspai.com/post/119984\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "a8219abdba6596e17bb689a0c1afe2f5fbc37451",
-          "title": "新玩意 257｜少数派的编辑们最近买了啥？",
-          "link": "https://sspai.com/post/119988",
-          "pubDate": "2026-12-03T12:14:00.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
-          "content": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...<a href=\"https://sspai.com/post/119988\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-07T03:26:29.541Z",
+      "fetchedAt": "2026-12-07T15:11:52.744Z",
       "items": [
+        {
+          "id": "9437cf2f1460ad6d94bd197acb004b92f5afc50b",
+          "title": "国产大模型的天花板，不该由英伟达决定",
+          "link": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-07T10:47:24.000Z",
+          "author": "张子豪",
+          "contentSnippet": "国产大模型的上限，不该由英伟达决定\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "国产大模型的上限，不该由英伟达决定<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "8e52be02e7a436de23178d903b68932abd8e35ff",
+          "title": "64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科",
+          "link": "https://www.ifanr.com/1699290?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-07T10:02:52.000Z",
+          "author": "陈世琛",
+          "contentSnippet": "特斯拉说了，这是 L2 级驾驶辅助。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "特斯拉说了，这是 L2 级驾驶辅助。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "4bf164ebee9e9357fbb9d0f43d94469d78456471",
+          "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
+          "link": "https://www.ifanr.com/1699109?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-07T04:00:00.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "App 时代过去，苹果需要再革命一次\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "App 时代过去，苹果需要再革命一次<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "8fcf1f1600d2ff6c58c563788ef5658fc08f6f9c",
           "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
@@ -282,43 +312,13 @@
           "contentSnippet": "告别屏幕公摊\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "告别屏幕公摊<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "afdf71a45a5be53bc1bfa6ac8a43ca7a9ec35c21",
-          "title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
-          "link": "https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-03T09:31:39.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "智能从来不是电动车的专利，也不只有一种标准答案。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "智能从来不是电动车的专利，也不只有一种标准答案。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "4252263969e56f7a3311795b600d52baba353cf2",
-          "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
-          "link": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-03T08:05:08.000Z",
-          "author": "张子豪",
-          "contentSnippet": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "263f8c3ba0228e7c6686c8b651d7cd13f148ebc7",
-          "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
-          "link": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-03T04:41:31.000Z",
-          "author": "张子豪",
-          "contentSnippet": "编辑部的活现在都让它揽下来了\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "编辑部的活现在都让它揽下来了<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-07T03:26:28.446Z",
+      "fetchedAt": "2026-12-07T15:11:51.896Z",
       "items": [
         {
           "id": "9983a12706005b653564bbe373ebb0321dc06f54",
