@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-08T04:20:42.164Z",
+  "generatedAt": "2026-12-08T16:38:45.412Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-08T04:20:42.164Z",
+      "fetchedAt": "2026-12-08T16:38:45.412Z",
       "items": [
+        {
+          "id": "860c2669e230f89ac35be9a366cfed1f26a3b5f5",
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "link": "https://sspai.com/post/120201",
+          "pubDate": "2026-12-08T09:00:00.000Z",
+          "author": "Matrix机器人",
+          "contentSnippet": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+          "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/120201\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "b15230bb30d111dc8046f448a6ef4f38e16a3e86",
+          "title": "我的 2026 年度好物",
+          "link": "https://sspai.com/post/120162",
+          "pubDate": "2026-12-08T07:21:28.000Z",
+          "author": "SIMON_",
+          "contentSnippet": "完美的商品并不存在。查看全文",
+          "content": "完美的商品并不存在。<a href=\"https://sspai.com/post/120162\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "8e9d6cd611401712c3f0c9e8df5f585cf729d966",
           "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
@@ -85,34 +105,34 @@
           "contentSnippet": "[......]\n查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
           "content": "<p>[......]</p><a href=\"https://sspai.com/prime/story/inside-release-notes-261205\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a >，订阅后可阅读全文。</p >",
           "image": ""
-        },
-        {
-          "id": "2590cabb6c1d8f0cccdcbc8be07b6e7340807632",
-          "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
-          "link": "https://sspai.com/post/120053",
-          "pubDate": "2026-12-05T07:57:37.000Z",
-          "author": "大大大K",
-          "contentSnippet": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。查看全文",
-          "content": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。<a href=\"https://sspai.com/post/120053\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "6c94c8078c940d6562dca96697ccf46e0dfa8f4b",
-          "title": "本周看什么 | 最近值得一看的 9 部作品",
-          "link": "https://sspai.com/post/120038",
-          "pubDate": "2026-12-04T10:39:05.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文",
-          "content": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...<a href=\"https://sspai.com/post/120038\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-08T04:20:40.939Z",
+      "fetchedAt": "2026-12-08T16:38:44.561Z",
       "items": [
+        {
+          "id": "9df6463533f35b55b80da3033e796f4da8a3025c",
+          "title": "影石终于想明白了，自拍屏该怎么做",
+          "link": "https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-08T12:24:57.000Z",
+          "author": "梁梦麟",
+          "contentSnippet": "影石巧妙地把自拍屏、自拍杆、补光灯、手机支架和遥控器折叠在了一起。即便不拍照，它也能充当手机支架和磁吸卡包。既然用户愿意为自拍多带一件装备出门，那就尽可能用这一件装备，满足她们一整天的拍摄需求。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "影石巧妙地把自拍屏、自拍杆、补光灯、手机支架和遥控器折叠在了一起。即便不拍照，它也能充当手机支架和磁吸卡包。既然用户愿意为自拍多带一件装备出门，那就尽可能用这一件装备，满足她们一整天的拍摄需求。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "05a53563aca25e37263de76e33a1146402dfeb8c",
+          "title": "首发实测：最有「活人感」的数字人来了，复联 5 上映前，我跟「雷神索尔」聊了聊育儿经",
+          "link": "https://www.ifanr.com/1699618?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-08T11:21:49.000Z",
+          "author": "姚桐",
+          "contentSnippet": "今天，生数科技的实时视频模型 Vidu S 短时间内迎来了第三次迭代。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "今天，生数科技的实时视频模型 Vidu S 短时间内迎来了第三次迭代。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "2ffc579a181b05ab4896cba69b023a17fe32dd91",
           "title": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
@@ -292,33 +312,13 @@
           "contentSnippet": "狼真来了。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "狼真来了。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "6fef1bbbdce2728453e7bb94b863c8b20d1f1351",
-          "title": "AI 已经能「开盒」所有人",
-          "link": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-04T08:48:03.000Z",
-          "author": "张子豪",
-          "contentSnippet": "AI 已经不知不觉中，改变了人类社会里太多的规则\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "AI 已经不知不觉中，改变了人类社会里太多的规则<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "866a1033ac16b5671bef82a533af3b1572929076",
-          "title": "一台国外买不到的理想 L9 Livis，让 200 万海外网友看傻了",
-          "link": "https://www.ifanr.com/1699174?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-04T07:54:22.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "May the best car win.\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "May the best car win.<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-08T04:20:40.296Z",
+      "fetchedAt": "2026-12-08T16:38:43.816Z",
       "items": [
         {
           "id": "9983a12706005b653564bbe373ebb0321dc06f54",
