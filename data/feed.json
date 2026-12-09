@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-08T16:38:45.412Z",
+  "generatedAt": "2026-12-09T02:33:59.812Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-08T16:38:45.412Z",
+      "fetchedAt": "2026-12-09T02:33:59.603Z",
       "items": [
+        {
+          "id": "2384ed46b3be5c401b192dbf38f30641a0ae136d",
+          "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+          "link": "https://sspai.com/post/120249",
+          "pubDate": "2026-12-09T00:30:59.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "北京试点智驾专属车险，魅族发布魅蓝 30 等。查看全文",
+          "content": "北京试点智驾专属车险，魅族发布魅蓝 30 等。<a href=\"https://sspai.com/post/120249\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "860c2669e230f89ac35be9a366cfed1f26a3b5f5",
           "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
@@ -95,24 +105,34 @@
           "contentSnippet": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
           "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119330\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "2539f617bd6512f67a79054990320f933439b075",
-          "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-          "link": "https://sspai.com/prime/story/inside-release-notes-261205",
-          "pubDate": "2026-12-05T09:01:11.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "[......]\n查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
-          "content": "<p>[......]</p><a href=\"https://sspai.com/prime/story/inside-release-notes-261205\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a >，订阅后可阅读全文。</p >",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-08T16:38:44.561Z",
+      "fetchedAt": "2026-12-09T02:33:59.812Z",
       "items": [
+        {
+          "id": "7ec46418bc83f005c448e2fb2f84b0597661fbac",
+          "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
+          "link": "https://www.ifanr.com/1699718?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-09T02:05:18.000Z",
+          "author": "山宗",
+          "contentSnippet": "改图比生图更重要\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "改图比生图更重要<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "6482b9b4d854749f48d51c029e875cafae7cffd4",
+          "title": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
+          "link": "https://www.ifanr.com/1699752?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-09T00:13:05.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 马斯克、赵长鹏声援遇难华人，家属募款已达 840 万美元\r\n· 消息称英伟达部分董事希望再次推迟提交季报\r\n· 比特币开发者提出抗量子签名方案，贝莱德等机构承诺支持测试\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 马斯克、赵长鹏声援遇难华人，家属募款已达 840 万美元\r\n· 消息称英伟达部分董事希望再次推迟提交季报\r\n· 比特币开发者提出抗量子签名方案，贝莱德等机构承诺支持测试<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "9df6463533f35b55b80da3033e796f4da8a3025c",
           "title": "影石终于想明白了，自拍屏该怎么做",
@@ -244,6 +264,16 @@
           "image": ""
         },
         {
+          "id": "19d20b5942107b2d15c36277d914894f16228b6a",
+          "title": "华为 Mate 90 Air 体验：4499 元起，最大的升级藏在名字里",
+          "link": "https://www.ifanr.com/1699805?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-06T10:00:35.000Z",
+          "author": "马扶摇",
+          "contentSnippet": "Mate 90 系列的敲门砖和焊门员\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "Mate 90 系列的敲门砖和焊门员<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
           "id": "14b05fe19891d285e38fd53428278dec64312510",
           "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
           "link": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -282,43 +312,13 @@
           "contentSnippet": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "5444ebb25d090accf0758fcfe932a3cefbd7306e",
-          "title": "用了 AI 之后，我变得不幸福了",
-          "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-05T02:03:35.000Z",
-          "author": "张子豪",
-          "contentSnippet": "年轻人的 AI 困境\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "年轻人的 AI 困境<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "c5931df990c184d617748a0aa887377890255d57",
-          "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-          "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-05T00:28:37.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数\r\n· 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录\r\n· 一汽-大众确认大众 CC 停产\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数\r\n· 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录\r\n· 一汽-大众确认大众 CC 停产<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "04d4915859950bb588480c32c79aaecf44823c67",
-          "title": "这次狼真来了！马斯克话音刚落，特斯拉 FSD 正式入华，定价 64000 元",
-          "link": "https://www.ifanr.com/1699164?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-04T11:52:01.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "狼真来了。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "狼真来了。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-08T16:38:43.816Z",
+      "fetchedAt": "2026-12-09T02:33:58.549Z",
       "items": [
         {
           "id": "9983a12706005b653564bbe373ebb0321dc06f54",
