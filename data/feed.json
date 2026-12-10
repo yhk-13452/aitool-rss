@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-09T16:32:31.097Z",
+  "generatedAt": "2026-12-10T06:49:59.670Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-09T16:32:31.097Z",
+      "fetchedAt": "2026-12-10T06:49:59.421Z",
       "items": [
+        {
+          "id": "e592a5de2dbb4e95736d37d7947ccc0230179094",
+          "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+          "link": "https://sspai.com/post/93614",
+          "pubDate": "2026-12-10T03:32:51.000Z",
+          "author": "烟酸Niacin",
+          "contentSnippet": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文",
+          "content": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。<a href=\"https://sspai.com/post/93614\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "d636556cd399d62a83952bfcb8b700689fb4e622",
+          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+          "link": "https://sspai.com/post/120288",
+          "pubDate": "2026-12-10T00:15:46.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文",
+          "content": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。<a href=\"https://sspai.com/post/120288\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "e21819fb4886858b35fa12313d29ca28f8133a4c",
           "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
@@ -85,34 +105,44 @@
           "contentSnippet": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
           "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...<a href=\"https://sspai.com/post/120177\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "727a34f2cac99f33fc97d8d09262e18527177af1",
-          "title": "派评 | 近期值得关注的 App",
-          "link": "https://sspai.com/post/120157",
-          "pubDate": "2026-12-07T10:13:44.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
-          "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/120157\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "68da3bcc441dd2513e69734e7c8deda00849df8b",
-          "title": "工作多年后，还有必要再读一个硕士吗？",
-          "link": "https://sspai.com/post/120120",
-          "pubDate": "2026-12-07T07:00:15.000Z",
-          "author": "gh445",
-          "contentSnippet": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。查看全文",
-          "content": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。<a href=\"https://sspai.com/post/120120\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-09T16:32:28.684Z",
+      "fetchedAt": "2026-12-10T06:49:59.670Z",
       "items": [
+        {
+          "id": "284926b126ac490f036b2d52d50ee058f4f1a6fc",
+          "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+          "link": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-10T06:20:18.000Z",
+          "author": "杜晨",
+          "contentSnippet": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "dacad942997b9a2fd1e084015bb313434139ae40",
+          "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+          "link": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-10T02:28:26.000Z",
+          "author": "彭海星",
+          "contentSnippet": "大家好，才是真的好\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "大家好，才是真的好<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "5f00f5e09c45b38b42a33e6d3730c36a7f61634c",
+          "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
+          "link": "https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-10T00:09:32.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 苹果 App Store 等五项服务崩了，现已全部恢复\r\n· 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token\r\n· 华为否认余承东不再负责 AI 大模型业务传闻\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 苹果 App Store 等五项服务崩了，现已全部恢复\r\n· 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token\r\n· 华为否认余承东不再负责 AI 大模型业务传闻<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "fbc8ae03ffd420a29c5186300aac7fcbf751f99c",
           "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
@@ -282,43 +312,13 @@
           "contentSnippet": "App 时代过去，苹果需要再革命一次\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "App 时代过去，苹果需要再革命一次<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "8fcf1f1600d2ff6c58c563788ef5658fc08f6f9c",
-          "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
-          "link": "https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-07T02:51:15.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "一台面向主流市场的拳头产品。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "一台面向主流市场的拳头产品。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "6a18ed6cbb25c0709d9044a6cd153781f6a3447b",
-          "title": "iPhone 输入法的「恐怖谷」，其实一点不恐怖",
-          "link": "https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-07T01:40:40.000Z",
-          "author": "彭海星",
-          "contentSnippet": "打字体验堪比打地鼠\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "打字体验堪比打地鼠<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "d8455f195832c449b73ce08ea31b5942c4cdfaad",
-          "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
-          "link": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-07T00:00:09.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 曝美国考虑限制 AI 加密研究\r\n· Google Antigravity 周活达 500 万\r\n· 天问二号首次取得小行星样品\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 曝美国考虑限制 AI 加密研究\r\n· Google Antigravity 周活达 500 万\r\n· 天问二号首次取得小行星样品<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-09T16:32:27.518Z",
+      "fetchedAt": "2026-12-10T06:49:58.275Z",
       "items": [
         {
           "id": "9983a12706005b653564bbe373ebb0321dc06f54",
