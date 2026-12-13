@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-13T00:02:15.577Z",
+  "generatedAt": "2026-12-13T13:21:51.582Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-13T00:02:15.577Z",
+      "fetchedAt": "2026-12-13T13:21:51.582Z",
       "items": [
+        {
+          "id": "8993ac0940eae8feabfce784ff91d62ad43ce5c4",
+          "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+          "link": "https://sspai.com/post/118271",
+          "pubDate": "2026-12-13T02:48:46.000Z",
+          "author": "纳兰音韵",
+          "contentSnippet": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文",
+          "content": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？<a href=\"https://sspai.com/post/118271\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "f7bc131bccf769e5f6538b78e069d80e791eddd2",
           "title": "如何看待可穿戴设备给出的健康建议？",
@@ -95,24 +105,24 @@
           "contentSnippet": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文",
           "content": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。<a href=\"https://sspai.com/post/120288\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "e21819fb4886858b35fa12313d29ca28f8133a4c",
-          "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-          "link": "https://sspai.com/post/120244",
-          "pubDate": "2026-12-09T09:30:00.000Z",
-          "author": "waychane",
-          "contentSnippet": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文",
-          "content": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...<a href=\"https://sspai.com/post/120244\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-13T00:02:15.569Z",
+      "fetchedAt": "2026-12-13T13:21:51.573Z",
       "items": [
+        {
+          "id": "eb7d6a643178903c2290ae86b7c6930d4ade967a",
+          "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+          "link": "https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-13T03:00:08.000Z",
+          "author": "山宗",
+          "contentSnippet": "GitHub 快成「野生数学顶刊」了\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "GitHub 快成「野生数学顶刊」了<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "d2866f68a35554adbb095157a253b9ae10032e12",
           "title": "这颗星球，总有一些生命让人念念不忘",
@@ -302,23 +312,13 @@
           "contentSnippet": "卡住苹果的，又是 AI\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "卡住苹果的，又是 AI<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "a77ac1160165c35ef75a75b186d5eed059f2eec9",
-          "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
-          "link": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-09T07:00:38.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "你的 AI 吃醋了\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "你的 AI 吃醋了<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-13T00:02:14.703Z",
+      "fetchedAt": "2026-12-13T13:21:50.307Z",
       "items": [
         {
           "id": "e60468e362f41df021959c088f5a2aaee3e83c41",
