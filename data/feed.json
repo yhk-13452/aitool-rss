@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-12T07:41:20.312Z",
+  "generatedAt": "2026-12-13T00:02:15.577Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-12T07:41:20.280Z",
+      "fetchedAt": "2026-12-13T00:02:15.577Z",
       "items": [
+        {
+          "id": "f7bc131bccf769e5f6538b78e069d80e791eddd2",
+          "title": "如何看待可穿戴设备给出的健康建议？",
+          "link": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+          "pubDate": "2026-12-12T07:53:54.000Z",
+          "author": "鸿苓",
+          "contentSnippet": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+          "content": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...<a href=\"https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a >，订阅后可阅读全文。</p >",
+          "image": ""
+        },
         {
           "id": "e1ef4f5d509ec0700112f2fd9fec6af07b2274e0",
           "title": "2026 全球主流 AI 大模型实测盘点",
@@ -95,23 +105,13 @@
           "contentSnippet": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文",
           "content": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...<a href=\"https://sspai.com/post/120244\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "b616fab3c101b0ddd8793b41541de031a7611f78",
-          "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-          "link": "https://sspai.com/post/120224",
-          "pubDate": "2026-12-09T07:00:00.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...查看全文",
-          "content": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...<a href=\"https://sspai.com/post/120224\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-12T07:41:20.311Z",
+      "fetchedAt": "2026-12-13T00:02:15.569Z",
       "items": [
         {
           "id": "d2866f68a35554adbb095157a253b9ae10032e12",
@@ -318,7 +318,7 @@
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-12T07:41:19.619Z",
+      "fetchedAt": "2026-12-13T00:02:14.703Z",
       "items": [
         {
           "id": "e60468e362f41df021959c088f5a2aaee3e83c41",
