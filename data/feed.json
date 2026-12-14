@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-14T05:01:24.025Z",
+  "generatedAt": "2026-12-14T22:29:28.224Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-14T05:01:23.861Z",
+      "fetchedAt": "2026-12-14T22:29:28.070Z",
       "items": [
+        {
+          "id": "510fe89099c7379fa25baac65f4cdb6d7293dad3",
+          "title": "派评 | 近期值得关注的 App",
+          "link": "https://sspai.com/post/120675",
+          "pubDate": "2026-12-14T09:40:50.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+          "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/120675\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "06b1ba806f248a56f70e9de13b1e54e4086b754c",
+          "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+          "link": "https://sspai.com/post/120661",
+          "pubDate": "2026-12-14T08:12:46.000Z",
+          "author": "waychane",
+          "contentSnippet": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...查看全文",
+          "content": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...<a href=\"https://sspai.com/post/120661\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "601ccd8095493d5469b2ec76cf420420642ec129",
           "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
@@ -85,34 +105,84 @@
           "contentSnippet": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。查看全文",
           "content": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。<a href=\"https://sspai.com/post/118462\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "6640d113efd91b4f2999356ec6b6516fadcd8929",
-          "title": "派早报：小米推出多款新品等",
-          "link": "https://sspai.com/post/120372",
-          "pubDate": "2026-12-11T00:43:14.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。查看全文",
-          "content": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。<a href=\"https://sspai.com/post/120372\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "ded6e71c11a6b3d569f65a1a59d717b3e0ebe58e",
-          "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
-          "link": "https://sspai.com/post/117393",
-          "pubDate": "2026-12-10T06:10:09.000Z",
-          "author": "Leshao",
-          "contentSnippet": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文",
-          "content": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。<a href=\"https://sspai.com/post/117393\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-14T05:01:24.025Z",
+      "fetchedAt": "2026-12-14T22:29:28.224Z",
       "items": [
+        {
+          "id": "da2eaa4b363a5d077faf088e7cc7228c05a2b0e7",
+          "title": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
+          "link": "https://www.ifanr.com/1701221?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T14:11:49.000Z",
+          "author": "张子豪",
+          "contentSnippet": "百万输入 Token 只要 1 元\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "百万输入 Token 只要 1 元<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "6555c16cdfb37dbf7c6c6bd9ce54ffc0de6ae651",
+          "title": "玛莎拉蒂换标尊界，究竟是谁高攀了谁？",
+          "link": "https://www.ifanr.com/1701143?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T12:37:21.000Z",
+          "author": "李华",
+          "contentSnippet": "生意，不过是各取所需。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "生意，不过是各取所需。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "5605310db4e5cac20481466cff7ceb47487558f2",
+          "title": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
+          "link": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T11:43:10.000Z",
+          "author": "张子豪",
+          "contentSnippet": "别再问哪个 AI 视频模型最强了\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "别再问哪个 AI 视频模型最强了<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "1ba358f9c1a337b6156c49c289a7cbe42ee32385",
+          "title": "不挑设备、没有续航焦虑：Bose 用一根 USB-C 线，让降噪耳机回归「即插即用」",
+          "link": "https://www.ifanr.com/1700529?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T10:14:43.000Z",
+          "author": "梁梦麟",
+          "contentSnippet": "在这个万物皆涨的年代，一根耳机线成了好体验的「最低门槛」\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "在这个万物皆涨的年代，一根耳机线成了好体验的「最低门槛」<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "4cc0903ded63e0582eea017f83368bfda2f037ba",
+          "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+          "link": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T09:49:48.000Z",
+          "author": "肖钦鹏",
+          "contentSnippet": "好游戏需要好舞台\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "好游戏需要好舞台<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "813f6d75447ce22c371c1fe7a19ea0b78fbac674",
+          "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+          "link": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T09:30:36.000Z",
+          "author": "姚桐",
+          "contentSnippet": "当每一个看似离谱的小念头都能在社区里立刻收到真人的回响，创造回到了年轻人手里。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "当每一个看似离谱的小念头都能在社区里立刻收到真人的回响，创造回到了年轻人手里。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "59e3aaf96ff9083c2472a9d0a15550071659edbb",
+          "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+          "link": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T08:05:14.000Z",
+          "author": "山宗",
+          "contentSnippet": "让真正的创作者给 AI 视频打分！\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "让真正的创作者给 AI 视频打分！<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "72ee145133abf6529956a5ea2b504a782deb707c",
           "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
@@ -242,83 +312,13 @@
           "contentSnippet": "诸神之战\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "诸神之战<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "b665ea84bd789ff3dcec74ae04eb81e931717ad6",
-          "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
-          "link": "https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-11T04:41:31.000Z",
-          "author": "李华",
-          "contentSnippet": "技术之外，智己也在研究怎么做好一辆家用车\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "技术之外，智己也在研究怎么做好一辆家用车<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "79eb0df2bea927d9f94597f9bacb072342177086",
-          "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
-          "link": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-11T00:10:18.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书\r\n· 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大\r\n· Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书\r\n· 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大\r\n· Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "c4832263093990cbb5f2c17d1634e455f55ecf54",
-          "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
-          "link": "https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-10T13:27:00.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "「标准版 Pro」\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "「标准版 Pro」<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "8e8a05a335c95090854e1aa00f7377b6089a6ff6",
-          "title": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元",
-          "link": "https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-10T10:28:18.000Z",
-          "author": "李华",
-          "contentSnippet": "不像 AMG，却又很 AMG。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "不像 AMG，却又很 AMG。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "fadcca46bd46cd46dabbd1d3118a8a6539796f4a",
-          "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
-          "link": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-10T08:32:57.000Z",
-          "author": "方俊鸣",
-          "contentSnippet": "先造一颗恒星，再造一群行星\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "先造一颗恒星，再造一群行星<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "13f8ba6165381e9180d2a9a1e7a86ad68cde6ab6",
-          "title": "快 20 岁的 Kindle 越卖越贵，为什么买单的年轻人却越来越多？",
-          "link": "https://www.ifanr.com/1700155?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-10T08:18:28.000Z",
-          "author": "方俊鸣",
-          "contentSnippet": "如何选择和使用技术，本身就是一种品味\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "如何选择和使用技术，本身就是一种品味<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "284926b126ac490f036b2d52d50ee058f4f1a6fc",
-          "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
-          "link": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-10T06:20:18.000Z",
-          "author": "杜晨",
-          "contentSnippet": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-14T05:01:22.869Z",
+      "fetchedAt": "2026-12-14T22:29:27.450Z",
       "items": [
         {
           "id": "e60468e362f41df021959c088f5a2aaee3e83c41",
