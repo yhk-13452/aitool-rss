@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-13T13:21:51.582Z",
+  "generatedAt": "2026-12-14T05:01:24.025Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-13T13:21:51.582Z",
+      "fetchedAt": "2026-12-14T05:01:23.861Z",
       "items": [
+        {
+          "id": "601ccd8095493d5469b2ec76cf420420642ec129",
+          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+          "link": "https://sspai.com/post/120610",
+          "pubDate": "2026-12-14T02:00:14.000Z",
+          "author": "Microhoo",
+          "contentSnippet": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...查看全文",
+          "content": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...<a href=\"https://sspai.com/post/120610\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "e6d9a650984ad06e31d4063ea4015e9e61c9d61b",
+          "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+          "link": "https://sspai.com/post/120643",
+          "pubDate": "2026-12-13T23:31:44.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "民航局将充电宝 3C 要求扩大到境内始发国际航班\nOpenAI 发布 GPT-6.3 Astra\nTGA 2026 奖项公布\n澳大利亚青少年社交媒体禁令实施半年效果不佳\n闲鱼禁售境外大模型账号及境内外 API、Token 中转服务\n苹果计划在 2027 年全面更新产品线\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
+          "content": "<p>民航局将充电宝 3C 要求扩大到境内始发国际航班</p><p>OpenAI 发布 GPT-6.3 Astra</p><p>TGA 2026 奖项公布</p><p>澳大利亚青少年社交媒体禁令实施半年效果不佳</p><p>闲鱼禁售境外大模型账号及境内外 API、Token 中转服务</p><p>苹果计划在 2027 年全面更新产品线</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/120643\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "8993ac0940eae8feabfce784ff91d62ad43ce5c4",
           "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
@@ -85,34 +105,64 @@
           "contentSnippet": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文",
           "content": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。<a href=\"https://sspai.com/post/117393\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "e592a5de2dbb4e95736d37d7947ccc0230179094",
-          "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-          "link": "https://sspai.com/post/93614",
-          "pubDate": "2026-12-10T03:32:51.000Z",
-          "author": "烟酸Niacin",
-          "contentSnippet": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文",
-          "content": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。<a href=\"https://sspai.com/post/93614\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "d636556cd399d62a83952bfcb8b700689fb4e622",
-          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-          "link": "https://sspai.com/post/120288",
-          "pubDate": "2026-12-10T00:15:46.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文",
-          "content": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。<a href=\"https://sspai.com/post/120288\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-13T13:21:51.573Z",
+      "fetchedAt": "2026-12-14T05:01:24.025Z",
       "items": [
+        {
+          "id": "72ee145133abf6529956a5ea2b504a782deb707c",
+          "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+          "link": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T04:12:13.000Z",
+          "author": "山宗",
+          "contentSnippet": "AI 手机的先行者退场\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "AI 手机的先行者退场<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "3e689416d9e8bf4e13993a38ad9a186421b43870",
+          "title": "iPhone 20 周年最强新品潮，苹果还藏了一款你买不到的硬件",
+          "link": "https://www.ifanr.com/1700842?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T04:10:55.000Z",
+          "author": "方俊鸣",
+          "contentSnippet": "这回能信 Siri 一次吗\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "这回能信 Siri 一次吗<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "96c29f19c204559f589c17f021c7328341260832",
+          "title": "拍照讲究天时地利人和，现在「天时」可以自己造了",
+          "link": "https://www.ifanr.com/1700831?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T03:30:37.000Z",
+          "author": "爱范儿视频",
+          "contentSnippet": "当传统摄影的氙气闪光灯遇上当代计算摄影，催生了怎样的人像新物种？我们带着 vivo S70 旗舰版和人像套装来到大理，从借光、补光到造光，看看如何把「天时」掌握在自己手里。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "当传统摄影的氙气闪光灯遇上当代计算摄影，催生了怎样的人像新物种？我们带着 vivo S70 旗舰版和人像套装来到大理，从借光、补光到造光，看看如何把「天时」掌握在自己手里。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "7bc20b08a9f0499be6ff17d413f211a32688c73b",
+          "title": "领克 900L 上市，28.98 万元的七座大车，装下了一家人，也装下了这个品牌的十年",
+          "link": "https://www.ifanr.com/1700814?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T02:42:27.000Z",
+          "author": "刘学文",
+          "contentSnippet": "成家，立业。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "成家，立业。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "678a1c9fd8a39ba45633abce8ad9e25ca6ee9a61",
+          "title": "早报｜苹果明年新品曝光，智能眼镜、四曲面iPhone或将亮相/充电宝乘机新规拟收紧，仅有3C或不够/OiiOii推出视频模型「大众点评」",
+          "link": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-14T00:01:23.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明\r\n· 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署\r\n· 11 月国内手机出货量同比下滑三成\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· OpenAI 公开 12 篇数学手稿，提交 abc 猜想等难题的证明\r\n· 国家发改委将应对 AI 对就业的影响列入 2027 年工作部署\r\n· 11 月国内手机出货量同比下滑三成<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "eb7d6a643178903c2290ae86b7c6930d4ade967a",
           "title": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
@@ -262,63 +312,13 @@
           "contentSnippet": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "a85f7cacbba3659eb72e0989c6ceefc7f58d8b6f",
-          "title": "替黄仁勋上了 11 天班，她拿走 2000 万美元股票奖励……",
-          "link": "https://www.ifanr.com/1700309?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-10T02:38:07.000Z",
-          "author": "山宗",
-          "contentSnippet": "如何在创始人的个人影响力之外，建立成熟且有效的管理机制，已经成了和研发下一代 GPU 同样值得重视的问题。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "如何在创始人的个人影响力之外，建立成熟且有效的管理机制，已经成了和研发下一代 GPU 同样值得重视的问题。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "dacad942997b9a2fd1e084015bb313434139ae40",
-          "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
-          "link": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-10T02:28:26.000Z",
-          "author": "彭海星",
-          "contentSnippet": "大家好，才是真的好\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "大家好，才是真的好<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "5f00f5e09c45b38b42a33e6d3730c36a7f61634c",
-          "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
-          "link": "https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-10T00:09:32.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 苹果 App Store 等五项服务崩了，现已全部恢复\r\n· 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token\r\n· 华为否认余承东不再负责 AI 大模型业务传闻\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 苹果 App Store 等五项服务崩了，现已全部恢复\r\n· 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token\r\n· 华为否认余承东不再负责 AI 大模型业务传闻<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "ba934f6cef9d8ae5aaed55e046b5a7e34d8b53a1",
-          "title": "限时 16.98 万起！全系激光雷达+宁德时代电池，吉利银河 M8 正式上市",
-          "link": "https://www.ifanr.com/1700360?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-09T14:56:22.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "大五座，并非低于六座的选择。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "大五座，并非低于六座的选择。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "fbc8ae03ffd420a29c5186300aac7fcbf751f99c",
-          "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
-          "link": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-09T10:00:03.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "卡住苹果的，又是 AI\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "卡住苹果的，又是 AI<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-13T13:21:50.307Z",
+      "fetchedAt": "2026-12-14T05:01:22.869Z",
       "items": [
         {
           "id": "e60468e362f41df021959c088f5a2aaee3e83c41",
