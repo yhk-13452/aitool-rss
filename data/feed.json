@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-16T08:01:34.265Z",
+  "generatedAt": "2026-12-16T18:54:53.371Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-16T08:01:34.133Z",
+      "fetchedAt": "2026-12-16T18:54:53.324Z",
       "items": [
+        {
+          "id": "f9e1770ce0e2a68530199e7d10911552ff384680",
+          "title": "有关后量子加密，你值得了解的这些事",
+          "link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+          "pubDate": "2026-12-16T07:23:01.000Z",
+          "author": "广陵止息",
+          "contentSnippet": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+          "content": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...<a href=\"https://sspai.com/prime/story/post-quantum-migration-under-the-hood\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a >，订阅后可阅读全文。</p >",
+          "image": ""
+        },
         {
           "id": "56d97fb864068abe40db1ba9200344426d458b28",
           "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
@@ -95,24 +105,34 @@
           "contentSnippet": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
           "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/120675\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "06b1ba806f248a56f70e9de13b1e54e4086b754c",
-          "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
-          "link": "https://sspai.com/post/120661",
-          "pubDate": "2026-12-14T08:12:46.000Z",
-          "author": "waychane",
-          "contentSnippet": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...查看全文",
-          "content": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...<a href=\"https://sspai.com/post/120661\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-16T08:01:34.265Z",
+      "fetchedAt": "2026-12-16T18:54:53.371Z",
       "items": [
+        {
+          "id": "739fbdaacb09bba4c6fb5831fb926d61f88a9d88",
+          "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
+          "link": "https://www.ifanr.com/1701988?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-16T13:50:15.000Z",
+          "author": "彭海星",
+          "contentSnippet": "你今日睇咗未？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "你今日睇咗未？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "0050b0dd8afc153e5b303e3292a5ee8bfbdd6198",
+          "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+          "link": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-16T09:31:35.000Z",
+          "author": "山宗",
+          "contentSnippet": "AI 时代需要一朵安全云\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "AI 时代需要一朵安全云<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "085c1aa294736d70f7d8b56ec260a19e4be2e8e1",
           "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
@@ -292,33 +312,13 @@
           "contentSnippet": "别再问哪个 AI 视频模型最强了\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "别再问哪个 AI 视频模型最强了<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "1ba358f9c1a337b6156c49c289a7cbe42ee32385",
-          "title": "Bose 用一根 USB-C 线，让降噪耳机回归「即插即用」",
-          "link": "https://www.ifanr.com/1700529?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-14T10:14:43.000Z",
-          "author": "梁梦麟",
-          "contentSnippet": "在这个万物皆涨的年代，一根耳机线成了好体验的「最低门槛」\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "在这个万物皆涨的年代，一根耳机线成了好体验的「最低门槛」<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "4cc0903ded63e0582eea017f83368bfda2f037ba",
-          "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
-          "link": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-14T09:49:48.000Z",
-          "author": "肖钦鹏",
-          "contentSnippet": "好游戏需要好舞台\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "好游戏需要好舞台<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-16T08:01:33.366Z",
+      "fetchedAt": "2026-12-16T18:54:52.561Z",
       "items": [
         {
           "id": "e60468e362f41df021959c088f5a2aaee3e83c41",
