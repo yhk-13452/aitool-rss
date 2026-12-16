@@ -1,11 +1,41 @@
 {
-  "generatedAt": "2026-12-15T16:45:31.891Z",
+  "generatedAt": "2026-12-16T08:01:34.265Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-15T16:45:31.891Z",
+      "fetchedAt": "2026-12-16T08:01:34.133Z",
       "items": [
+        {
+          "id": "56d97fb864068abe40db1ba9200344426d458b28",
+          "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
+          "link": "https://sspai.com/post/94969",
+          "pubDate": "2026-12-16T06:47:30.000Z",
+          "author": "谷丰",
+          "contentSnippet": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。查看全文",
+          "content": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。<a href=\"https://sspai.com/post/94969\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "4172076ff70f1373b89047cf6bf4527b3fbb7673",
+          "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+          "link": "https://sspai.com/post/118379",
+          "pubDate": "2026-12-16T03:08:23.000Z",
+          "author": "CG艺术实验室",
+          "contentSnippet": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文",
+          "content": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=\"https://sspai.com/post/118379\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "080033e403c20a575b891ebdac5579dd69d3c2bb",
+          "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+          "link": "https://sspai.com/post/120800",
+          "pubDate": "2026-12-16T01:30:35.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。查看全文",
+          "content": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。<a href=\"https://sspai.com/post/120800\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "a5cf18068f83811d56917638ab0011c10ce32ef8",
           "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
@@ -75,44 +105,34 @@
           "contentSnippet": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...查看全文",
           "content": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...<a href=\"https://sspai.com/post/120661\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "601ccd8095493d5469b2ec76cf420420642ec129",
-          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "link": "https://sspai.com/post/120610",
-          "pubDate": "2026-12-14T02:00:14.000Z",
-          "author": "Microhoo",
-          "contentSnippet": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...查看全文",
-          "content": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...<a href=\"https://sspai.com/post/120610\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "e6d9a650984ad06e31d4063ea4015e9e61c9d61b",
-          "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
-          "link": "https://sspai.com/post/120643",
-          "pubDate": "2026-12-13T23:31:44.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "民航局将充电宝 3C 要求扩大到境内始发国际航班\nOpenAI 发布 GPT-6.3 Astra\nTGA 2026 奖项公布\n澳大利亚青少年社交媒体禁令实施半年效果不佳\n闲鱼禁售境外大模型账号及境内外 API、Token 中转服务\n苹果计划在 2027 年全面更新产品线\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
-          "content": "<p>民航局将充电宝 3C 要求扩大到境内始发国际航班</p><p>OpenAI 发布 GPT-6.3 Astra</p><p>TGA 2026 奖项公布</p><p>澳大利亚青少年社交媒体禁令实施半年效果不佳</p><p>闲鱼禁售境外大模型账号及境内外 API、Token 中转服务</p><p>苹果计划在 2027 年全面更新产品线</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/120643\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "8993ac0940eae8feabfce784ff91d62ad43ce5c4",
-          "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
-          "link": "https://sspai.com/post/118271",
-          "pubDate": "2026-12-13T02:48:46.000Z",
-          "author": "纳兰音韵",
-          "contentSnippet": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文",
-          "content": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？<a href=\"https://sspai.com/post/118271\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-15T16:45:31.463Z",
+      "fetchedAt": "2026-12-16T08:01:34.265Z",
       "items": [
+        {
+          "id": "085c1aa294736d70f7d8b56ec260a19e4be2e8e1",
+          "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
+          "link": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-16T06:16:54.000Z",
+          "author": "张子豪",
+          "contentSnippet": "依旧是视频生成 Top 1\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "依旧是视频生成 Top 1<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "6a2af78a4f808a57bf72ff3635a2f02eaab41193",
+          "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+          "link": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-16T00:18:55.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常\r\n· 国行 Switch 将于 12 月 31 日停止维修\r\n· 问界新 M7 上市，增程版 28.98 万元起\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常\r\n· 国行 Switch 将于 12 月 31 日停止维修\r\n· 问界新 M7 上市，增程版 28.98 万元起<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "f118daff84750cd1591ed228ee56a681ae194966",
           "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
@@ -121,6 +141,16 @@
           "author": "张子豪",
           "contentSnippet": "AI 可以越来越复杂，但使用 AI 应该越来越简单。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "AI 可以越来越复杂，但使用 AI 应该越来越简单。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "a28b74b5c99ee9206fa3bff778756c76b8bba72d",
+          "title": "28.98 万元起！问界 M7 又更新了，而且是大更新",
+          "link": "https://www.ifanr.com/1701851?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-15T11:12:01.000Z",
+          "author": "李华",
+          "contentSnippet": "还是那辆 M7，但又不是那辆 M7。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "还是那辆 M7，但又不是那辆 M7。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         },
         {
@@ -282,43 +312,13 @@
           "contentSnippet": "好游戏需要好舞台\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "好游戏需要好舞台<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "813f6d75447ce22c371c1fe7a19ea0b78fbac674",
-          "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
-          "link": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-14T09:30:36.000Z",
-          "author": "姚桐",
-          "contentSnippet": "当每一个看似离谱的小念头都能在社区里立刻收到真人的回响，创造回到了年轻人手里。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "当每一个看似离谱的小念头都能在社区里立刻收到真人的回响，创造回到了年轻人手里。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "59e3aaf96ff9083c2472a9d0a15550071659edbb",
-          "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
-          "link": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-14T08:05:14.000Z",
-          "author": "山宗",
-          "contentSnippet": "让真正的创作者给 AI 视频打分！\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "让真正的创作者给 AI 视频打分！<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "72ee145133abf6529956a5ea2b504a782deb707c",
-          "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
-          "link": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-14T04:12:13.000Z",
-          "author": "山宗",
-          "contentSnippet": "AI 手机的先行者退场\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "AI 手机的先行者退场<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-15T16:45:31.013Z",
+      "fetchedAt": "2026-12-16T08:01:33.366Z",
       "items": [
         {
           "id": "e60468e362f41df021959c088f5a2aaee3e83c41",
