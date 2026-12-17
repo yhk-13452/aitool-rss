@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-17T07:14:11.620Z",
+  "generatedAt": "2026-12-17T14:21:48.944Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-17T07:14:11.572Z",
+      "fetchedAt": "2026-12-17T14:21:48.944Z",
       "items": [
+        {
+          "id": "ee6314c5e43cc3fc73b1a84fac3ccf4ab1c4a824",
+          "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+          "link": "https://sspai.com/post/99910",
+          "pubDate": "2026-12-17T09:18:05.000Z",
+          "author": "Tp",
+          "contentSnippet": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。查看全文",
+          "content": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。<a href=\"https://sspai.com/post/99910\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "1d906e22c06eebabf3d098f3795f543a1f59668b",
+          "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+          "link": "https://sspai.com/post/120090",
+          "pubDate": "2026-12-17T06:16:18.000Z",
+          "author": "老木曾雪菜",
+          "contentSnippet": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。查看全文",
+          "content": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。<a href=\"https://sspai.com/post/120090\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "d78a85e30b9d963d780456f8a9420a3295c88c05",
           "title": "趁着年底，我们把几款复古周边做成了盲盒",
@@ -85,34 +105,44 @@
           "contentSnippet": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
           "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/120727\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "6052bed3da327fa720a50c5eaa2799620c247a3a",
-          "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-          "link": "https://sspai.com/post/120587",
-          "pubDate": "2026-12-15T07:37:45.000Z",
-          "author": "Vanilla",
-          "contentSnippet": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...查看全文",
-          "content": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...<a href=\"https://sspai.com/post/120587\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "e896343300284a62a5dabcda9470ffa165cddfe8",
-          "title": "这个跨年夜，来贵阳和科技一起过节",
-          "link": "https://sspai.com/post/120730",
-          "pubDate": "2026-12-15T03:57:18.000Z",
-          "author": "听歌的水獭",
-          "contentSnippet": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...查看全文",
-          "content": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...<a href=\"https://sspai.com/post/120730\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-17T07:14:11.619Z",
+      "fetchedAt": "2026-12-17T14:21:48.284Z",
       "items": [
+        {
+          "id": "f50f002d8a0c0e6030cddbf2428759ec4d02ec8a",
+          "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
+          "link": "https://www.ifanr.com/1701692?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-17T12:21:36.000Z",
+          "author": "杜晨",
+          "contentSnippet": "接下来哈苏大概率会补齐定焦大三元 E 系列镜头；而尚未榨干的性能或许意味着下一代机身的连拍、对焦性能会再进一步。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "接下来哈苏大概率会补齐定焦大三元 E 系列镜头；而尚未榨干的性能或许意味着下一代机身的连拍、对焦性能会再进一步。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "8502314d1440bcbf45918507cdc918b68d4644c3",
+          "title": "为什么模型总在「大智」与「大傻」之间反复横跳？",
+          "link": "https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-17T12:21:05.000Z",
+          "author": "杜晨",
+          "contentSnippet": "天才与疯子只有一线之隔\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "天才与疯子只有一线之隔<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "6804adde15a745580a1a749320da3aca685cfe9c",
+          "title": "当一首 AI 神曲有了「真人版」…",
+          "link": "https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-17T10:29:01.000Z",
+          "author": "方俊鸣",
+          "contentSnippet": "AI 音乐在重新发明「歌手」\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "AI 音乐在重新发明「歌手」<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "fd51bc25e59e145aaa08a5bd56a9deec7f95c00d",
           "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
@@ -171,6 +201,16 @@
           "author": "彭海星",
           "contentSnippet": "你今日睇咗未？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "你今日睇咗未？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "4d587c64ad3ad16a18a34418256d238979c57c0d",
+          "title": "9.99 万元起！第三代秦 PLUS EV 上市，比亚迪想撕掉「网约车」标签",
+          "link": "https://www.ifanr.com/1702212?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-16T10:22:27.000Z",
+          "author": "李华",
+          "contentSnippet": "除了便宜，秦 PLUS 还拿出了别的东西。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "除了便宜，秦 PLUS 还拿出了别的东西。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         },
         {
@@ -272,53 +312,13 @@
           "contentSnippet": "饭入愁肠愁更愁\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "饭入愁肠愁更愁<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "1423b0f366474d3fb9c1619d76cb54282ab5ce39",
-          "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
-          "link": "https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-15T02:36:03.000Z",
-          "author": "彭海星",
-          "contentSnippet": "少洗一次澡，多聊三千年\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "少洗一次澡，多聊三千年<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "f992faf78a80526fc34d6eef38c039dd319b77fb",
-          "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
-          "link": "https://www.ifanr.com/1701040?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-15T02:35:57.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "坚持理念，也要提速\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "坚持理念，也要提速<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "d54284541c01ba0d75220e4ac2af872928d4c58a",
-          "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
-          "link": "https://www.ifanr.com/1701381?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-15T01:04:31.000Z",
-          "author": "李超凡",
-          "contentSnippet": "当 45 秒变成及格线之后，AI 视频迈入「成片时代」\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "当 45 秒变成及格线之后，AI 视频迈入「成片时代」<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "92a71733aed9370c94df3d85c24d2b73335a4561",
-          "title": "《时代》年度人物的事，能叫偷书吗？",
-          "link": "https://www.ifanr.com/1700594?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-15T01:00:24.000Z",
-          "author": "马扶摇",
-          "contentSnippet": "他们对于智能的理解走得太远，对于人的理解却没跟上脚步\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "他们对于智能的理解走得太远，对于人的理解却没跟上脚步<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-17T07:14:10.737Z",
+      "fetchedAt": "2026-12-17T14:21:47.009Z",
       "items": [
         {
           "id": "e60468e362f41df021959c088f5a2aaee3e83c41",
