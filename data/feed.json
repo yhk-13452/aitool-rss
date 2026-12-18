@@ -1,11 +1,41 @@
 {
-  "generatedAt": "2026-12-18T05:14:52.237Z",
+  "generatedAt": "2026-12-18T11:19:12.958Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-18T05:14:52.092Z",
+      "fetchedAt": "2026-12-18T11:19:12.774Z",
       "items": [
+        {
+          "id": "1a18a5a13caf3058810305867929d8e5572a534a",
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "link": "https://sspai.com/post/120995",
+          "pubDate": "2026-12-18T09:41:08.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...查看全文",
+          "content": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...<a href=\"https://sspai.com/post/120995\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "820901662f629197b7b4cd13c3db4dbd9b8e5a8a",
+          "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+          "link": "https://sspai.com/prime/story/inside-release-notes-261218",
+          "pubDate": "2026-12-18T08:08:34.000Z",
+          "author": "北鸮",
+          "contentSnippet": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
+          "content": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...<a href=\"https://sspai.com/prime/story/inside-release-notes-261218\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a >，订阅后可阅读全文。</p >",
+          "image": ""
+        },
+        {
+          "id": "6fa364a0d6aba24725e6cad3938ccb59b30f6ad3",
+          "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+          "link": "https://sspai.com/post/119798",
+          "pubDate": "2026-12-18T06:53:18.000Z",
+          "author": "Kianuni",
+          "contentSnippet": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。查看全文",
+          "content": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。<a href=\"https://sspai.com/post/119798\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "0d05d4d6ca2994be14daf0884a3d207bfe410987",
           "title": "11月音乐精选：听这6张专辑，开启新的缘分",
@@ -75,44 +105,34 @@
           "contentSnippet": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。查看全文",
           "content": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。<a href=\"https://sspai.com/post/120876\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "f9e1770ce0e2a68530199e7d10911552ff384680",
-          "title": "有关后量子加密，你值得了解的这些事",
-          "link": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
-          "pubDate": "2026-12-16T07:23:01.000Z",
-          "author": "广陵止息",
-          "contentSnippet": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
-          "content": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...<a href=\"https://sspai.com/prime/story/post-quantum-migration-under-the-hood\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a >，订阅后可阅读全文。</p >",
-          "image": ""
-        },
-        {
-          "id": "56d97fb864068abe40db1ba9200344426d458b28",
-          "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
-          "link": "https://sspai.com/post/94969",
-          "pubDate": "2026-12-16T06:47:30.000Z",
-          "author": "谷丰",
-          "contentSnippet": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。查看全文",
-          "content": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。<a href=\"https://sspai.com/post/94969\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "4172076ff70f1373b89047cf6bf4527b3fbb7673",
-          "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
-          "link": "https://sspai.com/post/118379",
-          "pubDate": "2026-12-16T03:08:23.000Z",
-          "author": "CG艺术实验室",
-          "contentSnippet": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文",
-          "content": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=\"https://sspai.com/post/118379\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-18T05:14:52.236Z",
+      "fetchedAt": "2026-12-18T11:19:12.957Z",
       "items": [
+        {
+          "id": "b0b65d8dab59a05c77078b6b7f0b95f3b8ba427d",
+          "title": "给汽车智驾开会员，为什么让人这么别扭？",
+          "link": "https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-18T10:03:36.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "欢迎来到大订阅时代\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "欢迎来到大订阅时代<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "0eec3003b8fa67a3b46063e31dbeecb3c0f6f5f5",
+          "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
+          "link": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-18T10:03:05.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "与不确定性共处\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "与不确定性共处<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "f62b444a7dd0ef5682d1dba830e2589a0580c492",
           "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
@@ -224,6 +244,16 @@
           "image": ""
         },
         {
+          "id": "80f83ff3bf6088f8c9fad001456e728a2f54aa0f",
+          "title": "股票跌了氛围灯自动变绿！赛豆 AIVA ME7 首秀，豆包把整个生态塞进了座舱",
+          "link": "https://www.ifanr.com/1702442?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-16T13:56:01.000Z",
+          "author": "陈世琛",
+          "contentSnippet": "含豆量最高的车。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "含豆量最高的车。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
           "id": "739fbdaacb09bba4c6fb5831fb926d61f88a9d88",
           "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
           "link": "https://www.ifanr.com/1701988?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -282,43 +312,13 @@
           "contentSnippet": "AI 可以越来越复杂，但使用 AI 应该越来越简单。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "AI 可以越来越复杂，但使用 AI 应该越来越简单。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "a28b74b5c99ee9206fa3bff778756c76b8bba72d",
-          "title": "28.98 万元起！问界 M7 又更新了，而且是大更新",
-          "link": "https://www.ifanr.com/1701851?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-15T11:12:01.000Z",
-          "author": "李华",
-          "contentSnippet": "还是那辆 M7，但又不是那辆 M7。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "还是那辆 M7，但又不是那辆 M7。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "e0eb836c76b67fda626356b2f0590bbb3dca6c9f",
-          "title": "实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧",
-          "link": "https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-15T09:12:17.000Z",
-          "author": "方俊鸣",
-          "contentSnippet": "终于来了！\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "终于来了！<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "cd4c075088c64cbef843fdbb943a1699f3faaf78",
-          "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
-          "link": "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-15T07:06:14.000Z",
-          "author": "山宗",
-          "contentSnippet": "奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-18T05:14:51.402Z",
+      "fetchedAt": "2026-12-18T11:19:12.147Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
