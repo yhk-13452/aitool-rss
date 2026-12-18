@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T11:19:12.958Z",
+  "generatedAt": "2026-12-18T17:41:47.052Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-18T11:19:12.774Z",
+      "fetchedAt": "2026-12-18T17:41:46.726Z",
       "items": [
         {
           "id": "1a18a5a13caf3058810305867929d8e5572a534a",
@@ -111,8 +111,38 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-18T11:19:12.957Z",
+      "fetchedAt": "2026-12-18T17:41:47.051Z",
       "items": [
+        {
+          "id": "547096c0c6f6a5c130026243465a6090e83f1deb",
+          "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
+          "link": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-18T14:21:44.000Z",
+          "author": "罗嘉阳",
+          "contentSnippet": "戏还得靠「懂人」来拍\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "戏还得靠「懂人」来拍<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "3a41524c84c6ca7569e1d41f255dfd50e6bad2a9",
+          "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
+          "link": "https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-18T13:57:09.000Z",
+          "author": "刘学文",
+          "contentSnippet": "地平线并不只想做汽车智驾。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "地平线并不只想做汽车智驾。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "3b56ba1e3260748a84aa7dab0538a3f90f7ae4e3",
+          "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
+          "link": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-18T12:16:11.000Z",
+          "author": "爱范儿",
+          "contentSnippet": "在 Agent 时代守护人的意义\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "在 Agent 时代守护人的意义<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "b0b65d8dab59a05c77078b6b7f0b95f3b8ba427d",
           "title": "给汽车智驾开会员，为什么让人这么别扭？",
@@ -282,43 +312,13 @@
           "contentSnippet": "AI 时代需要一朵安全云\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "AI 时代需要一朵安全云<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "085c1aa294736d70f7d8b56ec260a19e4be2e8e1",
-          "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
-          "link": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-16T06:16:54.000Z",
-          "author": "张子豪",
-          "contentSnippet": "依旧是视频生成 Top 1\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "依旧是视频生成 Top 1<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "6a2af78a4f808a57bf72ff3635a2f02eaab41193",
-          "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
-          "link": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-16T00:18:55.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常\r\n· 国行 Switch 将于 12 月 31 日停止维修\r\n· 问界新 M7 上市，增程版 28.98 万元起\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常\r\n· 国行 Switch 将于 12 月 31 日停止维修\r\n· 问界新 M7 上市，增程版 28.98 万元起<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "f118daff84750cd1591ed228ee56a681ae194966",
-          "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
-          "link": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-15T13:13:03.000Z",
-          "author": "张子豪",
-          "contentSnippet": "AI 可以越来越复杂，但使用 AI 应该越来越简单。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "AI 可以越来越复杂，但使用 AI 应该越来越简单。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-18T11:19:12.147Z",
+      "fetchedAt": "2026-12-18T17:41:45.733Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
