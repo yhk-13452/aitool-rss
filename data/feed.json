@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T21:55:27.917Z",
+  "generatedAt": "2026-12-19T01:15:07.009Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-18T21:55:27.785Z",
+      "fetchedAt": "2026-12-19T01:15:06.754Z",
       "items": [
         {
           "id": "1a18a5a13caf3058810305867929d8e5572a534a",
@@ -111,8 +111,18 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-18T21:55:27.917Z",
+      "fetchedAt": "2026-12-19T01:15:07.009Z",
       "items": [
+        {
+          "id": "b2d50534bfbb28c19ca246f5d75f2f1f78fd7e1c",
+          "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+          "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-19T00:50:02.000Z",
+          "author": "山宗",
+          "contentSnippet": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "547096c0c6f6a5c130026243465a6090e83f1deb",
           "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
@@ -302,23 +312,13 @@
           "contentSnippet": "除了便宜，秦 PLUS 还拿出了别的东西。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "除了便宜，秦 PLUS 还拿出了别的东西。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "0050b0dd8afc153e5b303e3292a5ee8bfbdd6198",
-          "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
-          "link": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-16T09:31:35.000Z",
-          "author": "山宗",
-          "contentSnippet": "AI 时代需要一朵安全云\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "AI 时代需要一朵安全云<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-18T21:55:26.871Z",
+      "fetchedAt": "2026-12-19T01:15:05.687Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
