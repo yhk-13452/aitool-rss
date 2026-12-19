@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T01:15:07.009Z",
+  "generatedAt": "2026-12-19T06:12:47.445Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-19T01:15:06.754Z",
+      "fetchedAt": "2026-12-19T06:12:47.444Z",
       "items": [
         {
           "id": "1a18a5a13caf3058810305867929d8e5572a534a",
@@ -111,8 +111,18 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-19T01:15:07.009Z",
+      "fetchedAt": "2026-12-19T06:12:47.416Z",
       "items": [
+        {
+          "id": "76bdf2059cc1402f9c1534f97fc4677143df55c1",
+          "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+          "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-19T01:49:53.000Z",
+          "author": "山宗",
+          "contentSnippet": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "b2d50534bfbb28c19ca246f5d75f2f1f78fd7e1c",
           "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
@@ -302,23 +312,13 @@
           "contentSnippet": "你今日睇咗未？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "你今日睇咗未？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "4d587c64ad3ad16a18a34418256d238979c57c0d",
-          "title": "9.99 万元起！第三代秦 PLUS EV 上市，比亚迪想撕掉「网约车」标签",
-          "link": "https://www.ifanr.com/1702212?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-16T10:22:27.000Z",
-          "author": "李华",
-          "contentSnippet": "除了便宜，秦 PLUS 还拿出了别的东西。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "除了便宜，秦 PLUS 还拿出了别的东西。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-19T01:15:05.687Z",
+      "fetchedAt": "2026-12-19T06:12:46.476Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
