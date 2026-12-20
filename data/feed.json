@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T01:53:40.891Z",
+  "generatedAt": "2026-12-20T08:03:12.543Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-20T01:53:40.891Z",
+      "fetchedAt": "2026-12-20T08:03:12.515Z",
       "items": [
         {
           "id": "4d30ac95af0737dac745d19bd8c899236c127ac9",
@@ -111,8 +111,18 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-20T01:53:40.889Z",
+      "fetchedAt": "2026-12-20T08:03:12.543Z",
       "items": [
+        {
+          "id": "9ddef4de6ce3bdf7ccc92c8d7d23c35c14c8c04a",
+          "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+          "link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-20T03:11:08.000Z",
+          "author": "山宗",
+          "contentSnippet": "数学进入了一个新纪元。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "数学进入了一个新纪元。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "76bdf2059cc1402f9c1534f97fc4677143df55c1",
           "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
@@ -302,23 +312,13 @@
           "contentSnippet": "含豆量最高的车。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "含豆量最高的车。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "739fbdaacb09bba4c6fb5831fb926d61f88a9d88",
-          "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
-          "link": "https://www.ifanr.com/1701988?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-16T13:50:15.000Z",
-          "author": "彭海星",
-          "contentSnippet": "你今日睇咗未？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "你今日睇咗未？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-20T01:53:40.102Z",
+      "fetchedAt": "2026-12-20T08:03:11.229Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
