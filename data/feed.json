@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T15:05:34.698Z",
+  "generatedAt": "2026-12-21T22:36:33.043Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-21T15:05:34.698Z",
+      "fetchedAt": "2026-12-21T22:36:33.026Z",
       "items": [
         {
           "id": "485c9ab897e0c3bdc17d71912e6c0dfe9dc06dcf",
@@ -111,8 +111,28 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-21T15:05:31.885Z",
+      "fetchedAt": "2026-12-21T22:36:33.043Z",
       "items": [
+        {
+          "id": "0fc397c9437c3db57c721cce42e790f34330d0f5",
+          "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+          "link": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-21T17:07:13.000Z",
+          "author": "彭海星",
+          "contentSnippet": "爱情、诗歌与纪念\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "爱情、诗歌与纪念<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "a0e87212bf81eee5ee478d5db6736cd670810960",
+          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+          "link": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-21T16:45:56.000Z",
+          "author": "彭海星",
+          "contentSnippet": "什么叫机械降神，这就叫机械降神\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "什么叫机械降神，这就叫机械降神<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "a239d3b240083f9aa5c392fd6f76a7eb1139f5a9",
           "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
@@ -292,33 +312,13 @@
           "contentSnippet": "· 《GTA VI》成为美国历史上首发规模最大的游戏\r\n· 保时捷 CEO：911 永远不会推出纯电版\r\n· 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "· 《GTA VI》成为美国历史上首发规模最大的游戏\r\n· 保时捷 CEO：911 永远不会推出纯电版\r\n· 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "519cd9b224fab1ae5814eea7e6bf3b50277a2180",
-          "title": "31.98 万元起！一年重做一次旗舰，智己 LS9 2.0 把全线控底盘变成了标配",
-          "link": "https://www.ifanr.com/1702875?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-17T15:58:30.000Z",
-          "author": "李华",
-          "contentSnippet": "智己在 30 万元市场换了一种打法。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "智己在 30 万元市场换了一种打法。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "f50f002d8a0c0e6030cddbf2428759ec4d02ec8a",
-          "title": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
-          "link": "https://www.ifanr.com/1701692?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-17T12:21:36.000Z",
-          "author": "杜晨",
-          "contentSnippet": "接下来哈苏大概率会补齐定焦大三元 E 系列镜头；而尚未榨干的性能或许意味着下一代机身的连拍、对焦性能会再进一步。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "接下来哈苏大概率会补齐定焦大三元 E 系列镜头；而尚未榨干的性能或许意味着下一代机身的连拍、对焦性能会再进一步。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-21T15:05:31.610Z",
+      "fetchedAt": "2026-12-21T22:36:32.241Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
