@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-20T23:29:53.595Z",
+  "generatedAt": "2026-12-21T05:31:08.220Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-20T23:29:53.595Z",
+      "fetchedAt": "2026-12-21T05:31:08.220Z",
       "items": [
+        {
+          "id": "5bb26732634559df5a2044976437a0fa74fe9e0b",
+          "title": "一起盘算盘算，2026 到底哪家盘划算？",
+          "link": "https://sspai.com/post/121117",
+          "pubDate": "2026-12-21T03:30:00.000Z",
+          "author": "大大大K",
+          "contentSnippet": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？查看全文",
+          "content": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？<a href=\"https://sspai.com/post/121117\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "c5f42d757978ef91caaee7b139dc8f0522e2d078",
+          "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+          "link": "https://sspai.com/post/121121",
+          "pubDate": "2026-12-20T23:11:40.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "Anthropic 宣布扩大 Claude 安全限制\n尊界制动踏板支架断裂事件通报调查结果，厂商启动召回\nOpenAI 融资受阻\n谷歌限制未登录用户查看前三页搜索结果\n1Password 被假面试者植入恶意代码导致数据泄漏\n苹果对中国大陆账号换区施加频率限制\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
+          "content": "<p>Anthropic 宣布扩大 Claude 安全限制</p><p>尊界制动踏板支架断裂事件通报调查结果，厂商启动召回</p><p>OpenAI 融资受阻</p><p>谷歌限制未登录用户查看前三页搜索结果</p><p>1Password 被假面试者植入恶意代码导致数据泄漏</p><p>苹果对中国大陆账号换区施加频率限制</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/121121\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "4d30ac95af0737dac745d19bd8c899236c127ac9",
           "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
@@ -85,34 +105,44 @@
           "contentSnippet": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。查看全文",
           "content": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。<a href=\"https://sspai.com/post/120954\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "ee6314c5e43cc3fc73b1a84fac3ccf4ab1c4a824",
-          "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
-          "link": "https://sspai.com/post/99910",
-          "pubDate": "2026-12-17T09:18:05.000Z",
-          "author": "Tp",
-          "contentSnippet": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。查看全文",
-          "content": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。<a href=\"https://sspai.com/post/99910\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "1d906e22c06eebabf3d098f3795f543a1f59668b",
-          "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-          "link": "https://sspai.com/post/120090",
-          "pubDate": "2026-12-17T06:16:18.000Z",
-          "author": "老木曾雪菜",
-          "contentSnippet": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。查看全文",
-          "content": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。<a href=\"https://sspai.com/post/120090\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-20T23:29:53.289Z",
+      "fetchedAt": "2026-12-21T05:31:08.151Z",
       "items": [
+        {
+          "id": "85a31f73028930629fe24bb181725a46f739c21a",
+          "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
+          "link": "https://www.ifanr.com/1702827?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-21T03:12:03.000Z",
+          "author": "彭海星",
+          "contentSnippet": "伟大的海盗与卑劣的小偷\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "伟大的海盗与卑劣的小偷<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "5c1ac3c3981e3c698e604ccba7eddcd6a32c3b7b",
+          "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+          "link": "https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-21T01:43:41.000Z",
+          "author": "方俊鸣",
+          "contentSnippet": "给手机装上一盏闪光灯\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "给手机装上一盏闪光灯<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "fbda3e469b0a335981806403cdef0c5a192e5ed2",
+          "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+          "link": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-21T00:39:48.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权\r\n· OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年\r\n· 腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权\r\n· OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年\r\n· 腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "9ddef4de6ce3bdf7ccc92c8d7d23c35c14c8c04a",
           "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
@@ -282,43 +312,13 @@
           "contentSnippet": "归根结底，都是前人把路走窄了\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "归根结底，都是前人把路走窄了<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "f8443ac6c3b83d18e1facd826485f4d6cbb83bb1",
-          "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
-          "link": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-17T00:00:36.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 新国标充电宝卖到四五百元、民航局回应将预留过渡期\r\n· 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款\r\n· 百度回应文心智能体平台停运：相关能力已并入「百度一镜」\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 新国标充电宝卖到四五百元、民航局回应将预留过渡期\r\n· 蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款\r\n· 百度回应文心智能体平台停运：相关能力已并入「百度一镜」<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "fee1760a58e1c60c08ea396f7c7d888b79618230",
-          "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
-          "link": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-16T22:55:08.000Z",
-          "author": "山宗",
-          "contentSnippet": "当「强到不能公开」成为 AI 厂商的新营销话术\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "当「强到不能公开」成为 AI 厂商的新营销话术<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "80f83ff3bf6088f8c9fad001456e728a2f54aa0f",
-          "title": "股票跌了氛围灯自动变绿！赛豆 AIVA ME7 首秀，豆包把整个生态塞进了座舱",
-          "link": "https://www.ifanr.com/1702442?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-16T13:56:01.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "含豆量最高的车。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "含豆量最高的车。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-20T23:29:52.826Z",
+      "fetchedAt": "2026-12-21T05:31:07.345Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
