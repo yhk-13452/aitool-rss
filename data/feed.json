@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T11:29:56.920Z",
+  "generatedAt": "2026-12-22T19:16:01.132Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-22T11:29:56.791Z",
+      "fetchedAt": "2026-12-22T19:16:00.959Z",
       "items": [
         {
           "id": "007dd78c5bbba2f62690b4faeeb658c60fec3186",
@@ -111,8 +111,18 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-22T11:29:56.920Z",
+      "fetchedAt": "2026-12-22T19:16:01.131Z",
       "items": [
+        {
+          "id": "8246ddd980d1dd384b1305550f9fc5d3a7a3a7dd",
+          "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+          "link": "https://www.ifanr.com/1703729?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-22T12:13:36.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "在减法中做加法\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "在减法中做加法<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "c0d35fea9269991990464c880a9a8cb4399104ca",
           "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
@@ -302,23 +312,13 @@
           "contentSnippet": "S 级也要「入门即标配」。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "S 级也要「入门即标配」。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "76bdf2059cc1402f9c1534f97fc4677143df55c1",
-          "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-          "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-19T01:49:53.000Z",
-          "author": "山宗",
-          "contentSnippet": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-22T11:29:55.692Z",
+      "fetchedAt": "2026-12-22T19:15:59.992Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
