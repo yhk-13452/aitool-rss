@@ -1,11 +1,41 @@
 {
-  "generatedAt": "2026-12-22T03:53:56.112Z",
+  "generatedAt": "2026-12-22T11:29:56.920Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-22T03:53:56.112Z",
+      "fetchedAt": "2026-12-22T11:29:56.791Z",
       "items": [
+        {
+          "id": "007dd78c5bbba2f62690b4faeeb658c60fec3186",
+          "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+          "link": "https://sspai.com/post/121233",
+          "pubDate": "2026-12-22T09:03:00.000Z",
+          "author": "Matrix机器人",
+          "contentSnippet": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+          "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/121233\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "0f779ebb0b2e738262b2c3ec44b41e77e73b4d67",
+          "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+          "link": "https://sspai.com/post/120416",
+          "pubDate": "2026-12-22T06:31:23.000Z",
+          "author": "Ventuss",
+          "contentSnippet": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。查看全文",
+          "content": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。<a href=\"https://sspai.com/post/120416\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "13109c7fa07cc23e251c5af64ed3d8be9d8f710b",
+          "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+          "link": "https://sspai.com/post/121051",
+          "pubDate": "2026-12-22T03:04:09.000Z",
+          "author": "PiEgg",
+          "contentSnippet": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？查看全文",
+          "content": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？<a href=\"https://sspai.com/post/121051\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "d2b1ad1be2ff6c5ea68e9938372c84a2216e3989",
           "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
@@ -75,44 +105,54 @@
           "contentSnippet": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ...查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
           "content": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ...<a href=\"https://sspai.com/prime/story/zhuanglesha-261219\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a >，订阅后可阅读全文。</p >",
           "image": ""
-        },
-        {
-          "id": "f430248b2c33cba639559d4afdcce5f3c0b0094e",
-          "title": "中国古代寺庙认神指南",
-          "link": "https://sspai.com/post/119975",
-          "pubDate": "2026-12-19T07:45:30.000Z",
-          "author": "中天与大瓶子",
-          "contentSnippet": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ...查看全文",
-          "content": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ...<a href=\"https://sspai.com/post/119975\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "1a18a5a13caf3058810305867929d8e5572a534a",
-          "title": "本周看什么 | 最近值得一看的 9 部作品",
-          "link": "https://sspai.com/post/120995",
-          "pubDate": "2026-12-18T09:41:08.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...查看全文",
-          "content": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...<a href=\"https://sspai.com/post/120995\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "820901662f629197b7b4cd13c3db4dbd9b8e5a8a",
-          "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-          "link": "https://sspai.com/prime/story/inside-release-notes-261218",
-          "pubDate": "2026-12-18T08:08:34.000Z",
-          "author": "北鸮",
-          "contentSnippet": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...查看全文\n本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
-          "content": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...<a href=\"https://sspai.com/prime/story/inside-release-notes-261218\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a >，订阅后可阅读全文。</p >",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-22T03:53:55.898Z",
+      "fetchedAt": "2026-12-22T11:29:56.920Z",
       "items": [
+        {
+          "id": "c0d35fea9269991990464c880a9a8cb4399104ca",
+          "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+          "link": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-22T10:01:37.000Z",
+          "author": "张子豪",
+          "contentSnippet": "Kimi：我斩杀我自己\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "Kimi：我斩杀我自己<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "a78690aaa88345c45999cd129936781843a6a3a8",
+          "title": "使用 Claude 的最好方法就是卸载 Claude",
+          "link": "https://www.ifanr.com/1703684?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-22T08:45:49.000Z",
+          "author": "马扶摇",
+          "contentSnippet": "Anthropic 全公司上下最拟人的竟然是 Claude\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "Anthropic 全公司上下最拟人的竟然是 Claude<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "2fe7b2a5d8c65fa4a598b834ef0d0cf28bea7cbb",
+          "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+          "link": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-22T05:08:47.000Z",
+          "author": "刘学文",
+          "contentSnippet": "去掉减速器，让力变透明。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "去掉减速器，让力变透明。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "6b879a9c36222220fb6ba0d41561d76461793b8d",
+          "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+          "link": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-22T05:01:05.000Z",
+          "author": "山宗",
+          "contentSnippet": "让机器人适应人的世界\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "让机器人适应人的世界<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "b46ae3553067e9a8f67354fa1acff4b55cfd2426",
           "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
@@ -121,16 +161,6 @@
           "author": "姚桐",
           "contentSnippet": "技术进步的意义，最终还是回到了人的身上。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "技术进步的意义，最终还是回到了人的身上。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "6b879a9c36222220fb6ba0d41561d76461793b8d",
-          "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-          "link": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-22T03:20:05.000Z",
-          "author": "山宗",
-          "contentSnippet": "让机器人适应人的世界\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "让机器人适应人的世界<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         },
         {
@@ -254,6 +284,16 @@
           "image": ""
         },
         {
+          "id": "0db340f8f80a9b01d80356457506ae0a2904a32b",
+          "title": "BaaS 17.08 万起！全新蔚来 ET5T 又能装又能野，要抢 SUV 饭碗了",
+          "link": "https://www.ifanr.com/1703642?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-19T15:55:25.000Z",
+          "author": "陈世琛",
+          "contentSnippet": "集大成之作。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "集大成之作。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
           "id": "623e1aa06e5f32a516daa42ddc79fa7ed5bde440",
           "title": "新一代奔驰 S 级上市！起售价大涨至 101.60 万元，立标终于能发光了",
           "link": "https://www.ifanr.com/1702919?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -272,53 +312,13 @@
           "contentSnippet": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "b2d50534bfbb28c19ca246f5d75f2f1f78fd7e1c",
-          "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-          "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-19T00:50:02.000Z",
-          "author": "山宗",
-          "contentSnippet": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "547096c0c6f6a5c130026243465a6090e83f1deb",
-          "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
-          "link": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-18T14:21:44.000Z",
-          "author": "罗嘉阳",
-          "contentSnippet": "戏还得靠「懂人」来拍\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "戏还得靠「懂人」来拍<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "3a41524c84c6ca7569e1d41f255dfd50e6bad2a9",
-          "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
-          "link": "https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-18T13:57:09.000Z",
-          "author": "刘学文",
-          "contentSnippet": "地平线并不只想做汽车智驾。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "地平线并不只想做汽车智驾。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "3b56ba1e3260748a84aa7dab0538a3f90f7ae4e3",
-          "title": "AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话",
-          "link": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-18T12:16:11.000Z",
-          "author": "爱范儿",
-          "contentSnippet": "在 Agent 时代守护人的意义\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "在 Agent 时代守护人的意义<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-22T03:53:55.087Z",
+      "fetchedAt": "2026-12-22T11:29:55.692Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
