@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-23T05:55:46.435Z",
+  "generatedAt": "2026-12-23T13:41:12.976Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-23T05:55:46.260Z",
+      "fetchedAt": "2026-12-23T13:41:12.976Z",
       "items": [
+        {
+          "id": "1cf2e53f0114882be9cbce2442a7407351dd0cfd",
+          "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+          "link": "https://sspai.com/post/120381",
+          "pubDate": "2026-12-23T09:31:30.000Z",
+          "author": "乔淼",
+          "contentSnippet": "目标就是用来实现的。计划就是用来完成的。查看全文",
+          "content": "目标就是用来实现的。计划就是用来完成的。<a href=\"https://sspai.com/post/120381\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "3225dade5efe11b9c220b3a4646934cb27ec02f2",
+          "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+          "link": "https://sspai.com/post/119597",
+          "pubDate": "2026-12-23T06:49:49.000Z",
+          "author": "随便好啦",
+          "contentSnippet": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。查看全文",
+          "content": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。<a href=\"https://sspai.com/post/119597\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "3f2cb29b066183a325e22ecac493389d621bcc39",
           "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
@@ -85,34 +105,54 @@
           "contentSnippet": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
           "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120733\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "5bb26732634559df5a2044976437a0fa74fe9e0b",
-          "title": "一起盘算盘算，2026 到底哪家盘划算？",
-          "link": "https://sspai.com/post/121117",
-          "pubDate": "2026-12-21T03:30:00.000Z",
-          "author": "大大大K",
-          "contentSnippet": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？查看全文",
-          "content": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？<a href=\"https://sspai.com/post/121117\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "4d30ac95af0737dac745d19bd8c899236c127ac9",
-          "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
-          "link": "https://sspai.com/post/121048",
-          "pubDate": "2026-12-19T13:00:00.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...查看全文",
-          "content": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...<a href=\"https://sspai.com/post/121048\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-23T05:55:46.435Z",
+      "fetchedAt": "2026-12-23T13:41:12.925Z",
       "items": [
+        {
+          "id": "643ebe28dd19f0c5c55e2425099b0167b5e13051",
+          "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
+          "link": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-23T11:01:20.000Z",
+          "author": "方俊鸣",
+          "contentSnippet": "这个年末，AI 有话对你说\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "这个年末，AI 有话对你说<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "3b8c4b76ac12eefd45ada9dafd3f688f3dd9e5b4",
+          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+          "link": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-23T09:00:26.000Z",
+          "author": "爱范儿",
+          "contentSnippet": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "358b598b0f152d9433fef7615f1c29305383908c",
+          "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+          "link": "https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-23T08:00:48.000Z",
+          "author": "爱范儿",
+          "contentSnippet": "专为 AI 造的车，绝对不能是一台「速成车」。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "专为 AI 造的车，绝对不能是一台「速成车」。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "73d170641c7dd82592e3ce6dc21c7645fb850bcf",
+          "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
+          "link": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-23T07:43:20.000Z",
+          "author": "张子豪",
+          "contentSnippet": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "4b94c164b31f117c9c1b62e8e607f77e5b8f5f26",
           "title": "人类首次！星舰实现「一塔双捕」，火箭完全复用时代正在到来",
@@ -272,53 +312,13 @@
           "contentSnippet": "卓绝智慧，禁止使用\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "卓绝智慧，禁止使用<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "0fc397c9437c3db57c721cce42e790f34330d0f5",
-          "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
-          "link": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-21T17:07:13.000Z",
-          "author": "彭海星",
-          "contentSnippet": "爱情、诗歌与纪念\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "爱情、诗歌与纪念<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "a0e87212bf81eee5ee478d5db6736cd670810960",
-          "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-          "link": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-21T16:45:56.000Z",
-          "author": "彭海星",
-          "contentSnippet": "什么叫机械降神，这就叫机械降神\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "什么叫机械降神，这就叫机械降神<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "a239d3b240083f9aa5c392fd6f76a7eb1139f5a9",
-          "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
-          "link": "https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-21T10:17:46.000Z",
-          "author": "Selina",
-          "contentSnippet": "AI 正在让越来越多人有能力参与三维世界的创造\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "AI 正在让越来越多人有能力参与三维世界的创造<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "8c41c195a6f70ee6743a2849554ee46b066746f2",
-          "title": "5000 万新手机将装上「二手内存」，但你先别慌",
-          "link": "https://www.ifanr.com/1702947?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-21T07:32:00.000Z",
-          "author": "方俊鸣",
-          "contentSnippet": "新手机，二手内存？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "新手机，二手内存？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-23T05:55:45.202Z",
+      "fetchedAt": "2026-12-23T13:41:11.831Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
