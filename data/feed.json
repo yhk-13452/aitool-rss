@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-24T00:17:06.270Z",
+  "generatedAt": "2026-12-24T06:13:57.137Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-24T00:17:06.270Z",
+      "fetchedAt": "2026-12-24T06:13:56.864Z",
       "items": [
+        {
+          "id": "0f45065ff351ed135e982bf1ad3c76d21b929692",
+          "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+          "link": "https://sspai.com/post/121024",
+          "pubDate": "2026-12-24T03:08:02.000Z",
+          "author": "LOSSES",
+          "contentSnippet": "祝你能找到内心当中的平和与安宁。查看全文",
+          "content": "祝你能找到内心当中的平和与安宁。<a href=\"https://sspai.com/post/121024\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "843a1f5ddf16ecf7c32e3e6d467383d394c45f4e",
+          "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+          "link": "https://sspai.com/post/121384",
+          "pubDate": "2026-12-24T00:33:12.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文",
+          "content": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。<a href=\"https://sspai.com/post/121384\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "1cf2e53f0114882be9cbce2442a7407351dd0cfd",
           "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
@@ -85,34 +105,44 @@
           "contentSnippet": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...查看全文",
           "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...<a href=\"https://sspai.com/post/121210\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "485c9ab897e0c3bdc17d71912e6c0dfe9dc06dcf",
-          "title": "派评 | 近期值得关注的 App",
-          "link": "https://sspai.com/post/121178",
-          "pubDate": "2026-12-21T09:29:33.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
-          "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/121178\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "601c32b4b52168aeb7d1b88dbd9e34ebfd776242",
-          "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
-          "link": "https://sspai.com/post/120733",
-          "pubDate": "2026-12-21T06:57:33.000Z",
-          "author": "manman",
-          "contentSnippet": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120733\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-24T00:17:06.242Z",
+      "fetchedAt": "2026-12-24T06:13:57.137Z",
       "items": [
+        {
+          "id": "b6480ede49cbcb4cda9679e97d04e3204a67f7b2",
+          "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+          "link": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-24T05:37:32.000Z",
+          "author": "方俊鸣",
+          "contentSnippet": "从一人公司到睡大觉的一年\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "从一人公司到睡大觉的一年<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "f63ec101944e0c90b346fe3eacefe499947507c0",
+          "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+          "link": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-24T04:00:46.000Z",
+          "author": "李超凡",
+          "contentSnippet": "物理 AI 找到了第三个 Scaling 维度\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "物理 AI 找到了第三个 Scaling 维度<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "03724bf33ad214de435b8c5ad1f0a56d9bf334c0",
+          "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+          "link": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-24T00:25:58.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40%\r\n· 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿\r\n· AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40%\r\n· 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿\r\n· AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "643ebe28dd19f0c5c55e2425099b0167b5e13051",
           "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
@@ -282,43 +312,13 @@
           "contentSnippet": "GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "54f06e546e56fe38d6076fae2bbe50f37f504cb5",
-          "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
-          "link": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-22T00:20:46.000Z",
-          "author": "山宗",
-          "contentSnippet": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "9049ca38960812d02f7abde289fbf8c360cf1b18",
-          "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
-          "link": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-22T00:12:36.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star\r\n· Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍\r\n· 汤臣倍健以 7000 万元认购月之暗面 F 轮股份\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star\r\n· Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍\r\n· 汤臣倍健以 7000 万元认购月之暗面 F 轮股份<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "175ad1e785f2b49b347e4f86cbfbaf8311f9fab6",
-          "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
-          "link": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-21T23:01:10.000Z",
-          "author": "彭海星",
-          "contentSnippet": "卓绝智慧，禁止使用\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "卓绝智慧，禁止使用<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-24T00:17:05.336Z",
+      "fetchedAt": "2026-12-24T06:13:55.778Z",
       "items": [
         {
           "id": "c4a9bf3b32007951358394ad4f084c8b759d4c72",
