@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-25T23:57:22.788Z",
+  "generatedAt": "2026-12-26T05:47:26.716Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-25T23:57:22.580Z",
+      "fetchedAt": "2026-12-26T05:47:26.716Z",
       "items": [
+        {
+          "id": "e98dad3eda72e2db1be6e500416a2ab9b12dd1a1",
+          "title": "99 元，给新的一年留一点惊喜",
+          "link": "https://sspai.com/post/121563",
+          "pubDate": "2026-12-26T04:01:08.000Z",
+          "author": "什么陈",
+          "contentSnippet": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文",
+          "content": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。<a href=\"https://sspai.com/post/121563\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "14f3992ca7822ca92f8673481940ab2bb00b4902",
           "title": "本周看什么 | 最近值得一看的 10 部作品",
@@ -95,24 +105,34 @@
           "contentSnippet": "目标就是用来实现的。计划就是用来完成的。查看全文",
           "content": "目标就是用来实现的。计划就是用来完成的。<a href=\"https://sspai.com/post/120381\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "3225dade5efe11b9c220b3a4646934cb27ec02f2",
-          "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-          "link": "https://sspai.com/post/119597",
-          "pubDate": "2026-12-23T06:49:49.000Z",
-          "author": "随便好啦",
-          "contentSnippet": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。查看全文",
-          "content": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。<a href=\"https://sspai.com/post/119597\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-25T23:57:22.788Z",
+      "fetchedAt": "2026-12-26T05:47:25.469Z",
       "items": [
+        {
+          "id": "6d8ee8534e7ffabb4af3916392e61b68445a9ddb",
+          "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+          "link": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-26T04:14:09.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "复古，也可以很潮\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "复古，也可以很潮<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "2c2d4da8b2119d30c51a4d5fcc6a1824b64690c5",
+          "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+          "link": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-26T01:00:00.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统\r\n· SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进\r\n· 浙江完成首例植入式脑机接口临床应用\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统\r\n· SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进\r\n· 浙江完成首例植入式脑机接口临床应用<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "41f4d4cbd0e14b905624eaa01d2ac1b002314542",
           "title": "什么样的辅助驾驶，才值得付费？",
@@ -292,33 +312,13 @@
           "contentSnippet": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "358b598b0f152d9433fef7615f1c29305383908c",
-          "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
-          "link": "https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-23T08:00:48.000Z",
-          "author": "爱范儿",
-          "contentSnippet": "专为 AI 造的车，绝对不能是一台「速成车」。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "专为 AI 造的车，绝对不能是一台「速成车」。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "73d170641c7dd82592e3ce6dc21c7645fb850bcf",
-          "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
-          "link": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-23T07:43:20.000Z",
-          "author": "张子豪",
-          "contentSnippet": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-25T23:57:21.527Z",
+      "fetchedAt": "2026-12-26T05:47:25.009Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
