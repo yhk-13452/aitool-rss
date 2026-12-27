@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-27T01:28:39.174Z",
+  "generatedAt": "2026-12-27T08:46:36.976Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-27T01:28:39.174Z",
+      "fetchedAt": "2026-12-27T08:46:36.746Z",
       "items": [
+        {
+          "id": "f29ca3dad885d2a11807d3dffcb04e37d49cf787",
+          "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+          "link": "https://sspai.com/post/121442",
+          "pubDate": "2026-12-27T07:30:07.000Z",
+          "author": "玉树芝兰",
+          "contentSnippet": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文",
+          "content": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href=\"https://sspai.com/post/121442\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "e98dad3eda72e2db1be6e500416a2ab9b12dd1a1",
           "title": "99 元，给新的一年留一点惊喜",
@@ -95,24 +105,24 @@
           "contentSnippet": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文",
           "content": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。<a href=\"https://sspai.com/post/121384\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "1cf2e53f0114882be9cbce2442a7407351dd0cfd",
-          "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
-          "link": "https://sspai.com/post/120381",
-          "pubDate": "2026-12-23T09:31:30.000Z",
-          "author": "乔淼",
-          "contentSnippet": "目标就是用来实现的。计划就是用来完成的。查看全文",
-          "content": "目标就是用来实现的。计划就是用来完成的。<a href=\"https://sspai.com/post/120381\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-27T01:28:39.106Z",
+      "fetchedAt": "2026-12-27T08:46:36.976Z",
       "items": [
+        {
+          "id": "c469376f8979251f40e958b838037f39cd699261",
+          "title": "鸿蒙的第一个 1 亿，属于谁？",
+          "link": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-27T03:00:43.000Z",
+          "author": "艾 梵",
+          "contentSnippet": "一个操作系统的生长，千千万万人的接力\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "一个操作系统的生长，千千万万人的接力<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "6d8ee8534e7ffabb4af3916392e61b68445a9ddb",
           "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
@@ -302,23 +312,13 @@
           "contentSnippet": "坏了，路上怎么有蝙蝠侠。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "坏了，路上怎么有蝙蝠侠。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "3b8c4b76ac12eefd45ada9dafd3f688f3dd9e5b4",
-          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
-          "link": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-23T09:00:26.000Z",
-          "author": "爱范儿",
-          "contentSnippet": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-27T01:28:38.288Z",
+      "fetchedAt": "2026-12-27T08:46:35.960Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
