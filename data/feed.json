@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-28T08:03:17.819Z",
+  "generatedAt": "2026-12-28T18:58:20.629Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-28T08:03:17.780Z",
+      "fetchedAt": "2026-12-28T18:58:20.573Z",
       "items": [
+        {
+          "id": "beb87a2105895f352e61e033692d57d14f7e2547",
+          "title": "派评 | 近期值得关注的 App",
+          "link": "https://sspai.com/post/121804",
+          "pubDate": "2026-12-28T10:03:12.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+          "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/121804\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "8ce686e827662bdb7bfbc6182b3b85ef0b3beed3",
           "title": "教育的新目标，绝不是换套题来做",
@@ -95,24 +105,44 @@
           "contentSnippet": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文",
           "content": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等<a href=\"https://sspai.com/post/121513\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "cc6af3528ee4c2dac7c2a4eb4f6100c00c5700a8",
-          "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-          "link": "https://sspai.com/post/121231",
-          "pubDate": "2026-12-24T09:30:00.000Z",
-          "author": "M00Nface",
-          "contentSnippet": "我想了半天，觉得无论如何，得能自己上厕所。查看全文",
-          "content": "我想了半天，觉得无论如何，得能自己上厕所。<a href=\"https://sspai.com/post/121231\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-28T08:03:17.819Z",
+      "fetchedAt": "2026-12-28T18:58:20.628Z",
       "items": [
+        {
+          "id": "057d819d3e6c044e547c0da1c15f7b0c9f953ca8",
+          "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+          "link": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-28T11:50:33.000Z",
+          "author": "单玉喆",
+          "contentSnippet": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-video-01.mp4"
+        },
+        {
+          "id": "c27ff69d0168d93495ceb0bca437ffc38b951745",
+          "title": "史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3",
+          "link": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-28T08:49:35.000Z",
+          "author": "陈世琛",
+          "contentSnippet": "纯电的 M，会是更好的 M 吗？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "纯电的 M，会是更好的 M 吗？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "529be5777121ba72da738d729ff1eeecb6cc2d1e",
+          "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
+          "link": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-28T08:18:22.000Z",
+          "author": "山宗",
+          "contentSnippet": "这聊天框比我还懂我\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "这聊天框比我还懂我<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "97909d896dd4aae4a3974397dcae1c2334110825",
           "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
@@ -282,43 +312,13 @@
           "contentSnippet": "现实里春华秋实四季轮转，数字里天光云影永远存在。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "现实里春华秋实四季轮转，数字里天光云影永远存在。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "6051afd64d3dc535d196e03e8a25a1ae9fdbcc85",
-          "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
-          "link": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T07:49:27.000Z",
-          "author": "山宗",
-          "contentSnippet": "AI 越无所不能，越应该成全人的自由自在。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "AI 越无所不能，越应该成全人的自由自在。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "157e61b4c59533be4c4fc146ed4aa9d8faee79e4",
-          "title": "我玩了一周的「红果游戏」，有点停不下来了",
-          "link": "https://www.ifanr.com/1704267?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T06:14:56.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "游戏的「短剧」时代来临\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "游戏的「短剧」时代来临<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "b6480ede49cbcb4cda9679e97d04e3204a67f7b2",
-          "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
-          "link": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T05:37:32.000Z",
-          "author": "方俊鸣",
-          "contentSnippet": "从一人公司到睡大觉的一年\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "从一人公司到睡大觉的一年<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-28T08:03:17.048Z",
+      "fetchedAt": "2026-12-28T18:58:19.891Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
