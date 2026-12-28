@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-28T01:01:36.397Z",
+  "generatedAt": "2026-12-28T08:03:17.819Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-28T01:01:36.396Z",
+      "fetchedAt": "2026-12-28T08:03:17.780Z",
       "items": [
+        {
+          "id": "8ce686e827662bdb7bfbc6182b3b85ef0b3beed3",
+          "title": "教育的新目标，绝不是换套题来做",
+          "link": "https://sspai.com/post/121710",
+          "pubDate": "2026-12-28T06:14:15.000Z",
+          "author": "朱近野",
+          "contentSnippet": "去感受另一种教育，去成就另一种人。查看全文",
+          "content": "去感受另一种教育，去成就另一种人。<a href=\"https://sspai.com/post/121710\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "ce0661eb1866958894b51b8c0c8ac19edbca207a",
+          "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+          "link": "https://sspai.com/post/121230",
+          "pubDate": "2026-12-28T03:33:59.000Z",
+          "author": "JinWanng",
+          "contentSnippet": "突破通用控制限制，让三指手势也能传递。查看全文",
+          "content": "突破通用控制限制，让三指手势也能传递。<a href=\"https://sspai.com/post/121230\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "534b9dd0ce738ce21e124f3878d228db420c1f71",
           "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
@@ -85,34 +105,34 @@
           "contentSnippet": "我想了半天，觉得无论如何，得能自己上厕所。查看全文",
           "content": "我想了半天，觉得无论如何，得能自己上厕所。<a href=\"https://sspai.com/post/121231\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "7b0f982649623f8716f3cde8316adfcc8e7130e2",
-          "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-          "link": "https://sspai.com/post/121329",
-          "pubDate": "2026-12-24T07:00:00.000Z",
-          "author": "李数",
-          "contentSnippet": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文",
-          "content": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。<a href=\"https://sspai.com/post/121329\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "0f45065ff351ed135e982bf1ad3c76d21b929692",
-          "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-          "link": "https://sspai.com/post/121024",
-          "pubDate": "2026-12-24T03:08:02.000Z",
-          "author": "LOSSES",
-          "contentSnippet": "祝你能找到内心当中的平和与安宁。查看全文",
-          "content": "祝你能找到内心当中的平和与安宁。<a href=\"https://sspai.com/post/121024\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-28T01:01:32.715Z",
+      "fetchedAt": "2026-12-28T08:03:17.819Z",
       "items": [
+        {
+          "id": "97909d896dd4aae4a3974397dcae1c2334110825",
+          "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+          "link": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-28T04:02:15.000Z",
+          "author": "张子豪",
+          "contentSnippet": "Ling-3.3-flash拿下开源flash模型最高分41分\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "Ling-3.3-flash拿下开源flash模型最高分41分<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "32a289953c1d69f5940c5d75195c43c70253f0d8",
+          "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+          "link": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-28T02:00:38.000Z",
+          "author": "山宗",
+          "contentSnippet": "让 AI 视频模型按需上岗\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "让 AI 视频模型按需上岗<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "ff459db2f51dac23e131fff1204f16a2b545bcff",
           "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
@@ -292,33 +312,13 @@
           "contentSnippet": "从一人公司到睡大觉的一年\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "从一人公司到睡大觉的一年<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "f63ec101944e0c90b346fe3eacefe499947507c0",
-          "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
-          "link": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T04:00:46.000Z",
-          "author": "李超凡",
-          "contentSnippet": "物理 AI 找到了第三个 Scaling 维度\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "物理 AI 找到了第三个 Scaling 维度<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "03724bf33ad214de435b8c5ad1f0a56d9bf334c0",
-          "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
-          "link": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T00:25:58.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40%\r\n· 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿\r\n· AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40%\r\n· 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿\r\n· AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-28T01:01:31.615Z",
+      "fetchedAt": "2026-12-28T08:03:17.048Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
