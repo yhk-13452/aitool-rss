@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-27T20:38:53.645Z",
+  "generatedAt": "2026-12-28T01:01:36.397Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-27T20:38:53.645Z",
+      "fetchedAt": "2026-12-28T01:01:36.396Z",
       "items": [
+        {
+          "id": "534b9dd0ce738ce21e124f3878d228db420c1f71",
+          "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+          "link": "https://sspai.com/post/121734",
+          "pubDate": "2026-12-27T23:21:09.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "国补带动销售超 2.4 万亿，将优化实施机制\n黄仁勋称英伟达将成为前沿模型公司\n北京移动默认关闭境外来电与短信接收功能\n黑客借 AI 攻击银企直联账户，有企业被盗数百万元\n央行发布多用途预付卡新规，首次将虚拟卡纳入监管\n亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
+          "content": "<p>国补带动销售超 2.4 万亿，将优化实施机制</p><p>黄仁勋称英伟达将成为前沿模型公司</p><p>北京移动默认关闭境外来电与短信接收功能</p><p>黑客借 AI 攻击银企直联账户，有企业被盗数百万元</p><p>央行发布多用途预付卡新规，首次将虚拟卡纳入监管</p><p>亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/121734\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "f29ca3dad885d2a11807d3dffcb04e37d49cf787",
           "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
@@ -95,24 +105,24 @@
           "contentSnippet": "祝你能找到内心当中的平和与安宁。查看全文",
           "content": "祝你能找到内心当中的平和与安宁。<a href=\"https://sspai.com/post/121024\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "843a1f5ddf16ecf7c32e3e6d467383d394c45f4e",
-          "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-          "link": "https://sspai.com/post/121384",
-          "pubDate": "2026-12-24T00:33:12.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文",
-          "content": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。<a href=\"https://sspai.com/post/121384\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-27T20:38:53.609Z",
+      "fetchedAt": "2026-12-28T01:01:32.715Z",
       "items": [
+        {
+          "id": "ff459db2f51dac23e131fff1204f16a2b545bcff",
+          "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+          "link": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-28T00:00:56.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 我国 AI 日均 Token 调用量突破 1200 万亿\r\n· Google 开始限制 Gemini 协助破解加密系统\r\n· SK 海力士提前量产 HBM4E，先推 8 层 32GB 版\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 我国 AI 日均 Token 调用量突破 1200 万亿\r\n· Google 开始限制 Gemini 协助破解加密系统\r\n· SK 海力士提前量产 HBM4E，先推 8 层 32GB 版<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "c469376f8979251f40e958b838037f39cd699261",
           "title": "鸿蒙的第一个 1 亿，属于谁？",
@@ -224,6 +234,16 @@
           "image": ""
         },
         {
+          "id": "6f56ed658f3445972df76daf5927c0d1c4754216",
+          "title": "史上最强宾利来了！全新 Supersports 发布，正经 V8「大后超」",
+          "link": "https://www.ifanr.com/1704783?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-24T09:59:43.000Z",
+          "author": "李华",
+          "contentSnippet": "性能和定制，仍然是宾利维持品牌价值的两条路线。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "性能和定制，仍然是宾利维持品牌价值的两条路线。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
           "id": "5d642702df0a4f3ece43683c0112c10f8f88f93a",
           "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
           "link": "https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -292,33 +312,13 @@
           "contentSnippet": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40%\r\n· 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿\r\n· AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40%\r\n· 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿\r\n· AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "643ebe28dd19f0c5c55e2425099b0167b5e13051",
-          "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
-          "link": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-23T11:01:20.000Z",
-          "author": "方俊鸣",
-          "contentSnippet": "这个年末，AI 有话对你说\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "这个年末，AI 有话对你说<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "591b89741e9c8294936d5e29ac7e7b920873346c",
-          "title": "原厂「蝙蝠战车」！2027 款极氪 001 推出蝙蝠侠限量套装，明晚开启预售",
-          "link": "https://www.ifanr.com/1704306?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-23T10:29:07.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "坏了，路上怎么有蝙蝠侠。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "坏了，路上怎么有蝙蝠侠。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-27T20:38:52.839Z",
+      "fetchedAt": "2026-12-28T01:01:31.615Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
