@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T10:52:51.680Z",
+  "generatedAt": "2026-12-29T18:48:21.482Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-29T10:52:51.615Z",
+      "fetchedAt": "2026-12-29T18:48:21.231Z",
       "items": [
         {
           "id": "7e6b4c71881ab58f4b6e0645f4495525a31abb9e",
@@ -111,8 +111,28 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-29T10:52:51.680Z",
+      "fetchedAt": "2026-12-29T18:48:21.482Z",
       "items": [
+        {
+          "id": "929ca12c49a0be162be4a35ba4898476b583f580",
+          "title": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
+          "link": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-29T16:01:40.000Z",
+          "author": "彭海星",
+          "contentSnippet": "手机、家电即将退场，想买要趁早\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "手机、家电即将退场，想买要趁早<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "976b47d94710a12e3bda0daccae0b0cd5d1bfbf8",
+          "title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
+          "link": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-29T13:29:03.000Z",
+          "author": "李华",
+          "contentSnippet": "好开需要试过才懂，但快不需要解释。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "好开需要试过才懂，但快不需要解释。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "d49d35f63f9e4ef2ea8a04065f5a1f225031954e",
           "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
@@ -292,33 +312,13 @@
           "contentSnippet": "我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物）\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物）<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "9047efd163e0abd71366ec6d9f723f5f3079a844",
-          "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
-          "link": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-25T06:03:30.000Z",
-          "author": "刘学文",
-          "contentSnippet": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "f60a3f0a536aab2cd0b86fd7c3556bc19ec271d1",
-          "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
-          "link": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-25T00:38:11.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片\r\n· 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文\r\n· 追觅确认参加 CES 2027，但不设独立展台\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片\r\n· 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文\r\n· 追觅确认参加 CES 2027，但不设独立展台<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-29T10:52:50.826Z",
+      "fetchedAt": "2026-12-29T18:48:20.138Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
