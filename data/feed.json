@@ -1,11 +1,41 @@
 {
-  "generatedAt": "2026-12-29T02:23:06.440Z",
+  "generatedAt": "2026-12-29T10:52:51.680Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-29T02:23:06.200Z",
+      "fetchedAt": "2026-12-29T10:52:51.615Z",
       "items": [
+        {
+          "id": "7e6b4c71881ab58f4b6e0645f4495525a31abb9e",
+          "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+          "link": "https://sspai.com/post/121846",
+          "pubDate": "2026-12-29T09:03:00.000Z",
+          "author": "Matrix机器人",
+          "contentSnippet": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon查看全文",
+          "content": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "894d433d31857751b14f2e79ac8cb12f30e4061d",
+          "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+          "link": "https://sspai.com/post/121807",
+          "pubDate": "2026-12-29T06:23:05.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
+          "content": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。<a href=\"https://sspai.com/post/121807\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "eeb17b45907e720f922038eabfe17be253e7a714",
+          "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+          "link": "https://sspai.com/post/120982",
+          "pubDate": "2026-12-29T02:39:23.000Z",
+          "author": "JasonGO",
+          "contentSnippet": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文",
+          "content": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。<a href=\"https://sspai.com/post/120982\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "c049e9ac95f9a54c6d796d771ca820c5d700b69f",
           "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
@@ -75,44 +105,44 @@
           "contentSnippet": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文",
           "content": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。<a href=\"https://sspai.com/post/121563\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "14f3992ca7822ca92f8673481940ab2bb00b4902",
-          "title": "本周看什么 | 最近值得一看的 10 部作品",
-          "link": "https://sspai.com/post/121577",
-          "pubDate": "2026-12-25T10:03:41.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文",
-          "content": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...<a href=\"https://sspai.com/post/121577\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "393505fdf846b83304c2c41240eefceaf6d623d8",
-          "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
-          "link": "https://sspai.com/post/121353",
-          "pubDate": "2026-12-25T07:00:00.000Z",
-          "author": "程天冲",
-          "contentSnippet": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文",
-          "content": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...<a href=\"https://sspai.com/post/121353\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "7471bb5c418935695d36b37ca7efdcddf7eade3c",
-          "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-          "link": "https://sspai.com/post/119962",
-          "pubDate": "2026-12-25T02:24:53.000Z",
-          "author": "随便好啦",
-          "contentSnippet": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文",
-          "content": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。<a href=\"https://sspai.com/post/119962\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-29T02:23:06.440Z",
+      "fetchedAt": "2026-12-29T10:52:51.680Z",
       "items": [
+        {
+          "id": "d49d35f63f9e4ef2ea8a04065f5a1f225031954e",
+          "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+          "link": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-29T09:15:40.000Z",
+          "author": "张子豪",
+          "contentSnippet": "为我而生，由我创造。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "为我而生，由我创造。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "1fb7ccc698320916761317c7609d11e6d59f2565",
+          "title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
+          "link": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-29T08:24:38.000Z",
+          "author": "刘学文",
+          "contentSnippet": "农业的未来也需要机械化智能化。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "农业的未来也需要机械化智能化。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "1ebbcb843a544e09718ee60aeb1d33471fb083be",
+          "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+          "link": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-29T04:00:51.000Z",
+          "author": "艾 梵",
+          "contentSnippet": "全球密码体系加速迁移，移动终端该如何应对？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "全球密码体系加速迁移，移动终端该如何应对？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "cc90faacc4020dbb9eba2d97222c6307113cf987",
           "title": "建议连夜卸载 Claude，这才叫 AI 安全",
@@ -131,6 +161,16 @@
           "author": "郑廷旭",
           "contentSnippet": "· 消息称英伟达重组 AI 芯片测试团队\r\n· 追觅最高 6000 万美元贷款获批，仍待签约\r\n· 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "· 消息称英伟达重组 AI 芯片测试团队\r\n· 追觅最高 6000 万美元贷款获批，仍待签约\r\n· 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "38847f74991e5a27c1f7cecf9454c7e2084e7afc",
+          "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
+          "link": "https://www.ifanr.com/1705099?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-28T12:35:35.000Z",
+          "author": "李华",
+          "contentSnippet": "一家企业的老车升级规模，接近全行业 11 个月的新车销量。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "一家企业的老车升级规模，接近全行业 11 个月的新车销量。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         },
         {
@@ -272,53 +312,13 @@
           "contentSnippet": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片\r\n· 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文\r\n· 追觅确认参加 CES 2027，但不设独立展台\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片\r\n· 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文\r\n· 追觅确认参加 CES 2027，但不设独立展台<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "0dd21ef8147e882016d2044f30c72cb3f5f76d1b",
-          "title": "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
-          "link": "https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T15:28:35.000Z",
-          "author": "李华",
-          "contentSnippet": "不换壳的第六年，极氪继续给 001 加东西。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "不换壳的第六年，极氪继续给 001 加东西。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "4865d9ed4d3fac90c352aeefc74a95ea563e1a11",
-          "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
-          "link": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T11:00:22.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "龙虾的一生，AI 的一年\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "龙虾的一生，AI 的一年<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "f8f08a506e914ee17e36d85db2670db00623ce97",
-          "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
-          "link": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T10:02:43.000Z",
-          "author": "梁梦麟",
-          "contentSnippet": "睡前戒不掉手机、出差在飞机上睡不着？这款带呼吸灯的眼罩给出了新解法\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "睡前戒不掉手机、出差在飞机上睡不着？这款带呼吸灯的眼罩给出了新解法<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "6f56ed658f3445972df76daf5927c0d1c4754216",
-          "title": "史上最强宾利来了！全新 Supersports 发布，正经 V8「大后超」",
-          "link": "https://www.ifanr.com/1704783?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T09:59:43.000Z",
-          "author": "李华",
-          "contentSnippet": "性能和定制，仍然是宾利维持品牌价值的两条路线。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "性能和定制，仍然是宾利维持品牌价值的两条路线。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-29T02:23:05.179Z",
+      "fetchedAt": "2026-12-29T10:52:50.826Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
