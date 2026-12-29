@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-28T18:58:20.629Z",
+  "generatedAt": "2026-12-29T02:23:06.440Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-28T18:58:20.573Z",
+      "fetchedAt": "2026-12-29T02:23:06.200Z",
       "items": [
+        {
+          "id": "c049e9ac95f9a54c6d796d771ca820c5d700b69f",
+          "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+          "link": "https://sspai.com/post/121835",
+          "pubDate": "2026-12-29T00:26:12.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文",
+          "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...<a href=\"https://sspai.com/post/121835\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "beb87a2105895f352e61e033692d57d14f7e2547",
           "title": "派评 | 近期值得关注的 App",
@@ -95,24 +105,34 @@
           "contentSnippet": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文",
           "content": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。<a href=\"https://sspai.com/post/119962\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "38147d7482cdf633b52c86814532718ef7af3fff",
-          "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-          "link": "https://sspai.com/post/121513",
-          "pubDate": "2026-12-25T00:49:03.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文",
-          "content": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等<a href=\"https://sspai.com/post/121513\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-28T18:58:20.628Z",
+      "fetchedAt": "2026-12-29T02:23:06.440Z",
       "items": [
+        {
+          "id": "cc90faacc4020dbb9eba2d97222c6307113cf987",
+          "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+          "link": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-29T02:07:36.000Z",
+          "author": "山宗",
+          "contentSnippet": "谁允许你偷偷检查我电脑了？？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "谁允许你偷偷检查我电脑了？？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "329d3574914b0529f6c1a17f5dd6147b935439cd",
+          "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+          "link": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-29T00:41:46.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 消息称英伟达重组 AI 芯片测试团队\r\n· 追觅最高 6000 万美元贷款获批，仍待签约\r\n· 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 消息称英伟达重组 AI 芯片测试团队\r\n· 追觅最高 6000 万美元贷款获批，仍待签约\r\n· 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "057d819d3e6c044e547c0da1c15f7b0c9f953ca8",
           "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
@@ -292,33 +312,13 @@
           "contentSnippet": "性能和定制，仍然是宾利维持品牌价值的两条路线。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "性能和定制，仍然是宾利维持品牌价值的两条路线。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "5d642702df0a4f3ece43683c0112c10f8f88f93a",
-          "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行",
-          "link": "https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T09:00:34.000Z",
-          "author": "爱范儿",
-          "contentSnippet": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "d67dfff7f099b16d246640f1d0b16024cd200d4e",
-          "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
-          "link": "https://www.ifanr.com/1704326?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-24T08:06:54.000Z",
-          "author": "刘学文",
-          "contentSnippet": "现实里春华秋实四季轮转，数字里天光云影永远存在。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "现实里春华秋实四季轮转，数字里天光云影永远存在。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-28T18:58:19.891Z",
+      "fetchedAt": "2026-12-29T02:23:05.179Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
