@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-30T07:53:08.668Z",
+  "generatedAt": "2026-12-30T16:03:07.770Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-30T07:53:08.451Z",
+      "fetchedAt": "2026-12-30T16:03:07.435Z",
       "items": [
+        {
+          "id": "1f0faac186d22b310364e3a08853c1fd0560f3d6",
+          "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+          "link": "https://sspai.com/post/121517",
+          "pubDate": "2026-12-30T09:00:14.000Z",
+          "author": "一群小羊说",
+          "contentSnippet": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/121517\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "435da5032a0c864df6c82ae2711012f61a5603a5",
+          "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+          "link": "https://sspai.com/post/121770",
+          "pubDate": "2026-12-30T07:00:00.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。查看全文",
+          "content": "分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。<a href=\"https://sspai.com/post/121770\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "2e561462c9300b21478ad47e0c6ac7cb4a62b003",
           "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
@@ -85,34 +105,34 @@
           "contentSnippet": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
           "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/121804\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "8ce686e827662bdb7bfbc6182b3b85ef0b3beed3",
-          "title": "教育的新目标，绝不是换套题来做",
-          "link": "https://sspai.com/post/121710",
-          "pubDate": "2026-12-28T06:14:15.000Z",
-          "author": "朱近野",
-          "contentSnippet": "去感受另一种教育，去成就另一种人。查看全文",
-          "content": "去感受另一种教育，去成就另一种人。<a href=\"https://sspai.com/post/121710\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "ce0661eb1866958894b51b8c0c8ac19edbca207a",
-          "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
-          "link": "https://sspai.com/post/121230",
-          "pubDate": "2026-12-28T03:33:59.000Z",
-          "author": "JinWanng",
-          "contentSnippet": "突破通用控制限制，让三指手势也能传递。查看全文",
-          "content": "突破通用控制限制，让三指手势也能传递。<a href=\"https://sspai.com/post/121230\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-30T07:53:08.667Z",
+      "fetchedAt": "2026-12-30T16:03:07.770Z",
       "items": [
+        {
+          "id": "c2736b0562ddb28879702f9e0742199a9f0427a4",
+          "title": "生活没有那么多大事，但每一件小事都值得好好拍",
+          "link": "https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-30T14:59:33.000Z",
+          "author": "爱范儿",
+          "contentSnippet": "一年里的几件大事决定了人生的履历，散落在三百多天里的小事，才决定了这一年的质地。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "一年里的几件大事决定了人生的履历，散落在三百多天里的小事，才决定了这一年的质地。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "92a173e744cce8d000f23dc80596e351fa24defd",
+          "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+          "link": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-30T09:41:53.000Z",
+          "author": "张子豪",
+          "contentSnippet": "国产实时交互 AI 又进化了\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "国产实时交互 AI 又进化了<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "e17b313cc65941f0f2c4e168e5436ceaa8f18cd7",
           "title": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级",
@@ -292,33 +312,13 @@
           "contentSnippet": "· 我国 AI 日均 Token 调用量突破 1200 万亿\r\n· Google 开始限制 Gemini 协助破解加密系统\r\n· SK 海力士提前量产 HBM4E，先推 8 层 32GB 版\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "· 我国 AI 日均 Token 调用量突破 1200 万亿\r\n· Google 开始限制 Gemini 协助破解加密系统\r\n· SK 海力士提前量产 HBM4E，先推 8 层 32GB 版<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "c469376f8979251f40e958b838037f39cd699261",
-          "title": "鸿蒙的第一个 1 亿，属于谁？",
-          "link": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-27T03:00:43.000Z",
-          "author": "艾 梵",
-          "contentSnippet": "一个操作系统的生长，千千万万人的接力\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "一个操作系统的生长，千千万万人的接力<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "6d8ee8534e7ffabb4af3916392e61b68445a9ddb",
-          "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
-          "link": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-26T04:14:09.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "复古，也可以很潮\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "复古，也可以很潮<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-30T07:53:07.361Z",
+      "fetchedAt": "2026-12-30T16:03:06.691Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
