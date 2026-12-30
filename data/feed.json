@@ -1,19 +1,49 @@
 {
-  "generatedAt": "2026-12-30T00:35:15.384Z",
+  "generatedAt": "2026-12-30T07:53:08.668Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-30T00:35:15.384Z",
+      "fetchedAt": "2026-12-30T07:53:08.451Z",
       "items": [
+        {
+          "id": "2e561462c9300b21478ad47e0c6ac7cb4a62b003",
+          "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+          "link": "https://sspai.com/post/121876",
+          "pubDate": "2026-12-30T05:51:14.000Z",
+          "author": "少数派播客",
+          "contentSnippet": "少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。查看全文",
+          "content": "少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。<a href=\"https://sspai.com/post/121876\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "877df17b9de7ee43e17d04ddf50a96230efc1197",
+          "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+          "link": "https://sspai.com/post/121562",
+          "pubDate": "2026-12-30T02:13:39.000Z",
+          "author": "少数派00382289",
+          "contentSnippet": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文",
+          "content": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。<a href=\"https://sspai.com/post/121562\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "8ee4e27ffb452ef3add2922c28f1525343b3adb0",
+          "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+          "link": "https://sspai.com/post/121914",
+          "pubDate": "2026-12-29T23:54:14.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文",
+          "content": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。<a href=\"https://sspai.com/post/121914\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "7e6b4c71881ab58f4b6e0645f4495525a31abb9e",
           "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
           "link": "https://sspai.com/post/121846",
           "pubDate": "2026-12-29T09:03:00.000Z",
           "author": "Matrix机器人",
-          "contentSnippet": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon查看全文",
-          "content": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>",
+          "contentSnippet": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+          "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>",
           "image": ""
         },
         {
@@ -75,44 +105,34 @@
           "contentSnippet": "突破通用控制限制，让三指手势也能传递。查看全文",
           "content": "突破通用控制限制，让三指手势也能传递。<a href=\"https://sspai.com/post/121230\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "534b9dd0ce738ce21e124f3878d228db420c1f71",
-          "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-          "link": "https://sspai.com/post/121734",
-          "pubDate": "2026-12-27T23:21:09.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "国补带动销售超 2.4 万亿，将优化实施机制\n黄仁勋称英伟达将成为前沿模型公司\n北京移动默认关闭境外来电与短信接收功能\n黑客借 AI 攻击银企直联账户，有企业被盗数百万元\n央行发布多用途预付卡新规，首次将虚拟卡纳入监管\n亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
-          "content": "<p>国补带动销售超 2.4 万亿，将优化实施机制</p><p>黄仁勋称英伟达将成为前沿模型公司</p><p>北京移动默认关闭境外来电与短信接收功能</p><p>黑客借 AI 攻击银企直联账户，有企业被盗数百万元</p><p>央行发布多用途预付卡新规，首次将虚拟卡纳入监管</p><p>亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/121734\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "f29ca3dad885d2a11807d3dffcb04e37d49cf787",
-          "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-          "link": "https://sspai.com/post/121442",
-          "pubDate": "2026-12-27T07:30:07.000Z",
-          "author": "玉树芝兰",
-          "contentSnippet": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文",
-          "content": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href=\"https://sspai.com/post/121442\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "e98dad3eda72e2db1be6e500416a2ab9b12dd1a1",
-          "title": "99 元，给新的一年留一点惊喜",
-          "link": "https://sspai.com/post/121563",
-          "pubDate": "2026-12-26T04:01:08.000Z",
-          "author": "什么陈",
-          "contentSnippet": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文",
-          "content": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。<a href=\"https://sspai.com/post/121563\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-30T00:35:15.377Z",
+      "fetchedAt": "2026-12-30T07:53:08.667Z",
       "items": [
+        {
+          "id": "e17b313cc65941f0f2c4e168e5436ceaa8f18cd7",
+          "title": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级",
+          "link": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-30T01:20:13.000Z",
+          "author": "陈世琛",
+          "contentSnippet": "Make 阿维塔 Great Again.\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "Make 阿维塔 Great Again.<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "b94be6842ce7e2ad9922a44353a154cb9369cea3",
+          "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+          "link": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-30T01:04:43.000Z",
+          "author": "山宗",
+          "contentSnippet": "功夫再高，也怕菜刀\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "功夫再高，也怕菜刀<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "95a6c7f5d449b086d57cc2f2074eedaa5c542ff8",
           "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
@@ -292,33 +312,13 @@
           "contentSnippet": "复古，也可以很潮\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "复古，也可以很潮<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "2c2d4da8b2119d30c51a4d5fcc6a1824b64690c5",
-          "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
-          "link": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-26T01:00:00.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统\r\n· SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进\r\n· 浙江完成首例植入式脑机接口临床应用\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统\r\n· SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进\r\n· 浙江完成首例植入式脑机接口临床应用<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "41f4d4cbd0e14b905624eaa01d2ac1b002314542",
-          "title": "什么样的辅助驾驶，才值得付费？",
-          "link": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-25T11:58:42.000Z",
-          "author": "爱范儿视频",
-          "contentSnippet": "辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-30T00:35:14.077Z",
+      "fetchedAt": "2026-12-30T07:53:07.361Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
