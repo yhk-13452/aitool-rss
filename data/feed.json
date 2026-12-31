@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-30T22:03:03.925Z",
+  "generatedAt": "2026-12-31T02:37:34.246Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-30T22:03:03.925Z",
+      "fetchedAt": "2026-12-31T02:37:34.213Z",
       "items": [
+        {
+          "id": "06e5e3f8b28c1dd3f6b0aa72cd25292ee440161f",
+          "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+          "link": "https://sspai.com/post/121983",
+          "pubDate": "2026-12-31T00:41:56.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。查看全文",
+          "content": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。<a href=\"https://sspai.com/post/121983\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "1f0faac186d22b310364e3a08853c1fd0560f3d6",
           "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
@@ -95,24 +105,54 @@
           "contentSnippet": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文",
           "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...<a href=\"https://sspai.com/post/121835\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "beb87a2105895f352e61e033692d57d14f7e2547",
-          "title": "派评 | 近期值得关注的 App",
-          "link": "https://sspai.com/post/121804",
-          "pubDate": "2026-12-28T10:03:12.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
-          "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/121804\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-30T22:03:03.923Z",
+      "fetchedAt": "2026-12-31T02:37:34.246Z",
       "items": [
+        {
+          "id": "7ae58175136a3f50b9d06c1941d7a5f92c10ed77",
+          "title": "影石的第一台微单来了，它能成为中国的富士理光吗？",
+          "link": "https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T02:30:46.000Z",
+          "author": "方俊鸣",
+          "contentSnippet": "喜欢拍照的人，远比想成为摄影师的人多\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "喜欢拍照的人，远比想成为摄影师的人多<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "ffe0bd978d7a94a7c0d220724597b017fc4b8e02",
+          "title": "2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受",
+          "link": "https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T02:26:45.000Z",
+          "author": "李华",
+          "contentSnippet": "这两天，到底该不该买车？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "这两天，到底该不该买车？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "be910cee7a23fb770272353e0e3258dd2f2868e7",
+          "title": "比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意",
+          "link": "https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T01:48:48.000Z",
+          "author": "陈世琛",
+          "contentSnippet": "大势所趋。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "大势所趋。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "48e21090aacd93a12b6c375d4a052cafe7fab6b1",
+          "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+          "link": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T00:13:44.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗\r\n· Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台\r\n· 高盛预计，AI 相关安全支出年增速或达 45% 至 50%\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗\r\n· Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台\r\n· 高盛预计，AI 相关安全支出年增速或达 45% 至 50%<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "c2736b0562ddb28879702f9e0742199a9f0427a4",
           "title": "生活没有那么多大事，但每一件小事都值得好好拍",
@@ -272,53 +312,13 @@
           "contentSnippet": "纯电的 M，会是更好的 M 吗？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "纯电的 M，会是更好的 M 吗？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "529be5777121ba72da738d729ff1eeecb6cc2d1e",
-          "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
-          "link": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-28T08:18:22.000Z",
-          "author": "山宗",
-          "contentSnippet": "这聊天框比我还懂我\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "这聊天框比我还懂我<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "97909d896dd4aae4a3974397dcae1c2334110825",
-          "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
-          "link": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-28T04:02:15.000Z",
-          "author": "张子豪",
-          "contentSnippet": "Ling-3.3-flash拿下开源flash模型最高分41分\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "Ling-3.3-flash拿下开源flash模型最高分41分<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "32a289953c1d69f5940c5d75195c43c70253f0d8",
-          "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
-          "link": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-28T02:00:38.000Z",
-          "author": "山宗",
-          "contentSnippet": "让 AI 视频模型按需上岗\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "让 AI 视频模型按需上岗<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "ff459db2f51dac23e131fff1204f16a2b545bcff",
-          "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-          "link": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-28T00:00:56.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 我国 AI 日均 Token 调用量突破 1200 万亿\r\n· Google 开始限制 Gemini 协助破解加密系统\r\n· SK 海力士提前量产 HBM4E，先推 8 层 32GB 版\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 我国 AI 日均 Token 调用量突破 1200 万亿\r\n· Google 开始限制 Gemini 协助破解加密系统\r\n· SK 海力士提前量产 HBM4E，先推 8 层 32GB 版<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-30T22:03:02.627Z",
+      "fetchedAt": "2026-12-31T02:37:33.378Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
