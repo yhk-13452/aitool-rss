@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-31T10:46:03.452Z",
+  "generatedAt": "2026-12-31T18:41:22.367Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-31T10:46:03.294Z",
+      "fetchedAt": "2026-12-31T18:41:22.231Z",
       "items": [
+        {
+          "id": "48f72e84b22869d750e45023e366b7de57c20c44",
+          "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+          "link": "https://sspai.com/post/122084",
+          "pubDate": "2026-12-31T10:29:45.000Z",
+          "author": "少数派编辑部",
+          "contentSnippet": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+          "content": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...<a href=\"https://sspai.com/post/122084\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "ef289ff86f028cd2182dff5be452e4fe93b0c759",
           "title": "告别 2026，用这些数据回顾这一年",
@@ -95,24 +105,44 @@
           "contentSnippet": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
           "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/121846\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "894d433d31857751b14f2e79ac8cb12f30e4061d",
-          "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-          "link": "https://sspai.com/post/121807",
-          "pubDate": "2026-12-29T06:23:05.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
-          "content": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。<a href=\"https://sspai.com/post/121807\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-31T10:46:03.452Z",
+      "fetchedAt": "2026-12-31T18:41:22.366Z",
       "items": [
+        {
+          "id": "9163052aa2c5333322238612bdf59e7cbf77e50d",
+          "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+          "link": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T11:20:30.000Z",
+          "author": "方俊鸣",
+          "contentSnippet": "逃离数字，买回「麻烦」\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "逃离数字，买回「麻烦」<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "9fc311d83bf2c2debd7b3d002951489b40af5085",
+          "title": "荷兰拒绝 AI 眼镜",
+          "link": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T11:10:08.000Z",
+          "author": "方俊鸣",
+          "contentSnippet": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "06272c6c6ac8fc26c4c96acf105b84292529e8b7",
+          "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+          "link": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T11:05:04.000Z",
+          "author": "方俊鸣",
+          "contentSnippet": "用 iPhone，给 iPhone 写 App\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "用 iPhone，给 iPhone 写 App<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "67b643e9c34a3ecb06bdb20a62393b40a4fa32ed",
           "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
@@ -282,43 +312,13 @@
           "contentSnippet": "好开需要试过才懂，但快不需要解释。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "好开需要试过才懂，但快不需要解释。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "d49d35f63f9e4ef2ea8a04065f5a1f225031954e",
-          "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
-          "link": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-29T09:15:40.000Z",
-          "author": "张子豪",
-          "contentSnippet": "为我而生，由我创造。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "为我而生，由我创造。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "1fb7ccc698320916761317c7609d11e6d59f2565",
-          "title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
-          "link": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-29T08:24:38.000Z",
-          "author": "刘学文",
-          "contentSnippet": "农业的未来也需要机械化智能化。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "农业的未来也需要机械化智能化。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "d6075c79ebcc430b41e10a7e37cad02185090a5f",
-          "title": "AI 时代，如何科学「睡大觉」",
-          "link": "https://www.ifanr.com/1705745?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-29T07:50:54.000Z",
-          "author": "姚桐",
-          "contentSnippet": "就算明天没有更强的模型发布，今晚也值得睡个好觉，不是吗？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "就算明天没有更强的模型发布，今晚也值得睡个好觉，不是吗？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-31T10:46:02.596Z",
+      "fetchedAt": "2026-12-31T18:41:21.210Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
