@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-31T02:37:34.246Z",
+  "generatedAt": "2026-12-31T10:46:03.452Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-31T02:37:34.213Z",
+      "fetchedAt": "2026-12-31T10:46:03.294Z",
       "items": [
+        {
+          "id": "ef289ff86f028cd2182dff5be452e4fe93b0c759",
+          "title": "告别 2026，用这些数据回顾这一年",
+          "link": "https://sspai.com/post/121840",
+          "pubDate": "2026-12-31T07:58:46.000Z",
+          "author": "ElijahLee",
+          "contentSnippet": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
+          "content": "一起来看看你在这些数字载体上留下的痕迹吧。<a href=\"https://sspai.com/post/121840\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
+        {
+          "id": "3a10c02efac1ca4823bfe119cbde8e629d02e5ec",
+          "title": "城市漫游指南：在神户、在山与海之间散步",
+          "link": "https://sspai.com/post/121822",
+          "pubDate": "2026-12-31T03:04:55.000Z",
+          "author": "Hermanchannn",
+          "contentSnippet": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文",
+          "content": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...<a href=\"https://sspai.com/post/121822\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "06e5e3f8b28c1dd3f6b0aa72cd25292ee440161f",
           "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
@@ -85,34 +105,54 @@
           "contentSnippet": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
           "content": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。<a href=\"https://sspai.com/post/121807\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "eeb17b45907e720f922038eabfe17be253e7a714",
-          "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
-          "link": "https://sspai.com/post/120982",
-          "pubDate": "2026-12-29T02:39:23.000Z",
-          "author": "JasonGO",
-          "contentSnippet": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文",
-          "content": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。<a href=\"https://sspai.com/post/120982\" target=\"_blank\">查看全文</a>",
-          "image": ""
-        },
-        {
-          "id": "c049e9ac95f9a54c6d796d771ca820c5d700b69f",
-          "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
-          "link": "https://sspai.com/post/121835",
-          "pubDate": "2026-12-29T00:26:12.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文",
-          "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...<a href=\"https://sspai.com/post/121835\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-31T02:37:34.246Z",
+      "fetchedAt": "2026-12-31T10:46:03.452Z",
       "items": [
+        {
+          "id": "67b643e9c34a3ecb06bdb20a62393b40a4fa32ed",
+          "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+          "link": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T10:20:30.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "云备份，来得有点晚\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "云备份，来得有点晚<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "2fd78ef7f5c6a8bad1f809757f65466dd8b5cec5",
+          "title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
+          "link": "https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T08:41:45.000Z",
+          "author": "陈世琛",
+          "contentSnippet": "独一无二的车王，和他独一无二的车。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "独一无二的车王，和他独一无二的车。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "cac01965ba49dab8941b8602cfdd34fdc1405923",
+          "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+          "link": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T06:27:24.000Z",
+          "author": "张子豪",
+          "contentSnippet": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "e249582dfb6c9339adda7b9cc9181fd4bfecb9e3",
+          "title": "2027 年，这可能是你最该为 iPhone 做的第一件事",
+          "link": "https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T04:11:31.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "手机「养老」也有代价\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "手机「养老」也有代价<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "7ae58175136a3f50b9d06c1941d7a5f92c10ed77",
           "title": "影石的第一台微单来了，它能成为中国的富士理光吗？",
@@ -131,6 +171,16 @@
           "author": "李华",
           "contentSnippet": "这两天，到底该不该买车？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "这两天，到底该不该买车？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "61c52f40cd4aa9adac2a5f4e7cc11c7f62bee487",
+          "title": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
+          "link": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T02:22:32.000Z",
+          "author": "姚桐",
+          "contentSnippet": "回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         },
         {
@@ -171,6 +221,16 @@
           "author": "张子豪",
           "contentSnippet": "国产实时交互 AI 又进化了\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "国产实时交互 AI 又进化了<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "c0c1f833f8f4aa8feaa42fb09258ffc5d7018679",
+          "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+          "link": "https://www.ifanr.com/1705723?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-30T07:32:19.000Z",
+          "author": "姚桐",
+          "contentSnippet": "「AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。」\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "「AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。」<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         },
         {
@@ -244,73 +304,13 @@
           "image": ""
         },
         {
-          "id": "d8c6fa08a7a20f9347e9150677af2e77d5a735d3",
-          "title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
-          "link": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-29T07:00:11.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "国产算力的新家底\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "国产算力的新家底<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "1ebbcb843a544e09718ee60aeb1d33471fb083be",
-          "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
-          "link": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-29T04:00:51.000Z",
-          "author": "艾 梵",
-          "contentSnippet": "全球密码体系加速迁移，移动终端该如何应对？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "全球密码体系加速迁移，移动终端该如何应对？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "cc90faacc4020dbb9eba2d97222c6307113cf987",
-          "title": "建议连夜卸载 Claude，这才叫 AI 安全",
-          "link": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-29T02:07:36.000Z",
-          "author": "山宗",
-          "contentSnippet": "谁允许你偷偷检查我电脑了？？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "谁允许你偷偷检查我电脑了？？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "329d3574914b0529f6c1a17f5dd6147b935439cd",
-          "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
-          "link": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-29T00:41:46.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "· 消息称英伟达重组 AI 芯片测试团队\r\n· 追觅最高 6000 万美元贷款获批，仍待签约\r\n· 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "· 消息称英伟达重组 AI 芯片测试团队\r\n· 追觅最高 6000 万美元贷款获批，仍待签约\r\n· 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "38847f74991e5a27c1f7cecf9454c7e2084e7afc",
-          "title": "史上最大规模 OTA！涉及 300 万辆比亚迪，王传福终于来「还债」了",
-          "link": "https://www.ifanr.com/1705099?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-28T12:35:35.000Z",
-          "author": "李华",
-          "contentSnippet": "一家企业的老车升级规模，接近全行业 11 个月的新车销量。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "一家企业的老车升级规模，接近全行业 11 个月的新车销量。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "057d819d3e6c044e547c0da1c15f7b0c9f953ca8",
-          "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
-          "link": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-28T11:50:33.000Z",
-          "author": "单玉喆",
-          "contentSnippet": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-video-01.mp4"
-        },
-        {
-          "id": "c27ff69d0168d93495ceb0bca437ffc38b951745",
-          "title": "史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3",
-          "link": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-28T08:49:35.000Z",
-          "author": "陈世琛",
-          "contentSnippet": "纯电的 M，会是更好的 M 吗？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "纯电的 M，会是更好的 M 吗？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "id": "d6075c79ebcc430b41e10a7e37cad02185090a5f",
+          "title": "AI 时代，如何科学「睡大觉」",
+          "link": "https://www.ifanr.com/1705745?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-29T07:50:54.000Z",
+          "author": "姚桐",
+          "contentSnippet": "就算明天没有更强的模型发布，今晚也值得睡个好觉，不是吗？\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "就算明天没有更强的模型发布，今晚也值得睡个好觉，不是吗？<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         }
       ]
@@ -318,7 +318,7 @@
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-31T02:37:33.378Z",
+      "fetchedAt": "2026-12-31T10:46:02.596Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
