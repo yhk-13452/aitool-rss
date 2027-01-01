@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T00:28:10.858Z",
+  "generatedAt": "2027-01-01T08:12:01.584Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2027-01-01T00:28:10.558Z",
+      "fetchedAt": "2027-01-01T08:12:01.506Z",
       "items": [
         {
           "id": "48f72e84b22869d750e45023e366b7de57c20c44",
@@ -111,8 +111,18 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2027-01-01T00:28:10.858Z",
+      "fetchedAt": "2027-01-01T08:12:01.584Z",
       "items": [
+        {
+          "id": "82e8b24145b2d85d39ede578e9bb2654d8c05dcd",
+          "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+          "link": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2027-01-01T00:35:20.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问\r\n· 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地\r\n· 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问\r\n· 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地\r\n· 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "6501ae5584329adcfbed21c8a568ba6613435b4f",
           "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
@@ -121,6 +131,16 @@
           "author": "山宗",
           "contentSnippet": "依旧力大飞砖\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "依旧力大飞砖<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
+        {
+          "id": "67b643e9c34a3ecb06bdb20a62393b40a4fa32ed",
+          "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+          "link": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T23:00:30.000Z",
+          "author": "郑廷旭",
+          "contentSnippet": "云备份，来得有点晚\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "云备份，来得有点晚<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         },
         {
@@ -151,16 +171,6 @@
           "author": "方俊鸣",
           "contentSnippet": "用 iPhone，给 iPhone 写 App\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "用 iPhone，给 iPhone 写 App<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
-        },
-        {
-          "id": "67b643e9c34a3ecb06bdb20a62393b40a4fa32ed",
-          "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
-          "link": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-31T10:20:30.000Z",
-          "author": "郑廷旭",
-          "contentSnippet": "云备份，来得有点晚\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "云备份，来得有点晚<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
         },
         {
@@ -302,23 +312,13 @@
           "contentSnippet": "· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元\r\n· Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试\r\n· 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元\r\n· Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试\r\n· 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "929ca12c49a0be162be4a35ba4898476b583f580",
-          "title": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
-          "link": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-29T16:01:40.000Z",
-          "author": "彭海星",
-          "contentSnippet": "手机、家电即将退场，想买要趁早\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "手机、家电即将退场，想买要趁早<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2027-01-01T00:28:09.708Z",
+      "fetchedAt": "2027-01-01T08:12:00.295Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
