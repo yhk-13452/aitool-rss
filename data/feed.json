@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T16:39:04.570Z",
+  "generatedAt": "2027-01-01T22:42:43.109Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2027-01-01T16:39:04.505Z",
+      "fetchedAt": "2027-01-01T22:42:43.109Z",
       "items": [
         {
           "id": "27f999ca651002375de952a6f6d46f6d985b6b14",
@@ -111,7 +111,7 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2027-01-01T16:39:04.570Z",
+      "fetchedAt": "2027-01-01T22:42:43.001Z",
       "items": [
         {
           "id": "82e8b24145b2d85d39ede578e9bb2654d8c05dcd",
@@ -318,7 +318,7 @@
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2027-01-01T16:39:03.578Z",
+      "fetchedAt": "2027-01-01T22:42:42.093Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
