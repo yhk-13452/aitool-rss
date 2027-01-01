@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T18:41:22.367Z",
+  "generatedAt": "2027-01-01T00:28:10.858Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2026-12-31T18:41:22.231Z",
+      "fetchedAt": "2027-01-01T00:28:10.558Z",
       "items": [
         {
           "id": "48f72e84b22869d750e45023e366b7de57c20c44",
@@ -111,8 +111,18 @@
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2026-12-31T18:41:22.366Z",
+      "fetchedAt": "2027-01-01T00:28:10.858Z",
       "items": [
+        {
+          "id": "6501ae5584329adcfbed21c8a568ba6613435b4f",
+          "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+          "link": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+          "pubDate": "2026-12-31T23:50:41.000Z",
+          "author": "山宗",
+          "contentSnippet": "依旧力大飞砖\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "content": "依旧力大飞砖<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+          "image": ""
+        },
         {
           "id": "9163052aa2c5333322238612bdf59e7cbf77e50d",
           "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
@@ -302,23 +312,13 @@
           "contentSnippet": "手机、家电即将退场，想买要趁早\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "content": "手机、家电即将退场，想买要趁早<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
           "image": ""
-        },
-        {
-          "id": "976b47d94710a12e3bda0daccae0b0cd5d1bfbf8",
-          "title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
-          "link": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
-          "pubDate": "2026-12-29T13:29:03.000Z",
-          "author": "李华",
-          "contentSnippet": "好开需要试过才懂，但快不需要解释。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "content": "好开需要试过才懂，但快不需要解释。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2026-12-31T18:41:21.210Z",
+      "fetchedAt": "2027-01-01T00:28:09.708Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
