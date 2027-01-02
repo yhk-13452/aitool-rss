@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2027-01-02T03:26:09.620Z",
+  "generatedAt": "2027-01-02T11:25:24.474Z",
   "feeds": [
     {
       "id": "sspai",
       "title": "少数派",
-      "fetchedAt": "2027-01-02T03:26:09.619Z",
+      "fetchedAt": "2027-01-02T11:25:24.378Z",
       "items": [
+        {
+          "id": "e242cff099fa731a528815c7b897440ffe04750a",
+          "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+          "link": "https://sspai.com/post/121503",
+          "pubDate": "2027-01-02T03:02:27.000Z",
+          "author": "GoodWin",
+          "contentSnippet": "怎么让两块不同的屏幕在日常调节时，观感始终同步？查看全文",
+          "content": "怎么让两块不同的屏幕在日常调节时，观感始终同步？<a href=\"https://sspai.com/post/121503\" target=\"_blank\">查看全文</a>",
+          "image": ""
+        },
         {
           "id": "27f999ca651002375de952a6f6d46f6d985b6b14",
           "title": "本周看什么 | 最近值得一看的 9 部作品",
@@ -95,23 +105,13 @@
           "contentSnippet": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文",
           "content": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。<a href=\"https://sspai.com/post/121562\" target=\"_blank\">查看全文</a>",
           "image": ""
-        },
-        {
-          "id": "8ee4e27ffb452ef3add2922c28f1525343b3adb0",
-          "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
-          "link": "https://sspai.com/post/121914",
-          "pubDate": "2026-12-29T23:54:14.000Z",
-          "author": "少数派编辑部",
-          "contentSnippet": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文",
-          "content": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。<a href=\"https://sspai.com/post/121914\" target=\"_blank\">查看全文</a>",
-          "image": ""
         }
       ]
     },
     {
       "id": "ifanr",
       "title": "爱范儿",
-      "fetchedAt": "2027-01-02T03:26:09.588Z",
+      "fetchedAt": "2027-01-02T11:25:24.474Z",
       "items": [
         {
           "id": "82e8b24145b2d85d39ede578e9bb2654d8c05dcd",
@@ -318,7 +318,7 @@
     {
       "id": "ruanyifeng",
       "title": "阮一峰的网络日志",
-      "fetchedAt": "2027-01-02T03:26:08.805Z",
+      "fetchedAt": "2027-01-02T11:25:23.677Z",
       "items": [
         {
           "id": "51336cecf519ded82631c91f6a4daf9bf657a684",
